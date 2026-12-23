@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support &amp; FAQ — T68k</title>
+  <meta name="description" content="Support: T68k IntelliJ Helix, T68k Fish Helix">
+  <link rel="alternate" hreflang="en" href="https://t68k.titze.jp/support/">
+  <link rel="alternate" hreflang="de" href="https://t68k.titze.jp/de/support/">
+  <link rel="alternate" hreflang="ja" href="https://t68k.titze.jp/ja/support/">
+  <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/support/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../de/">
+        <span class="brand-mark">T68k</span>
+        <span class="brand-path">~/de/support</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../../de/#tools">tools</a>
+        <a href="../../de/#about">über</a>
+        <a href="../../de/support/" aria-current="page">support</a>
+        <a href="../../de/privacy/">datenschutz</a>
+        <span class="lang-switch" aria-label="Language"><a href="../../support/" hreflang="en">en</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../de/support/" hreflang="de" aria-current="true">de</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../ja/support/" hreflang="ja">ja</a></span>
+        <button class="theme-btn" id="theme-toggle" type="button" data-light="hell" data-dark="dunkel" aria-label="Toggle color theme">dunkel</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-header">
+      <div class="container">
+        <span class="eyebrow">Hilfe-Center · FAQ & Fehlerbehebung</span>
+        <h1>Support</h1>
+        <p class="doc-meta">Direkter Kontakt und praktische Hilfe zu allen T68k-Tools.</p>
+      </div>
+    </section>
+
+    <div class="container doc-body">
+      <h2>Kontakt &amp; Fehlermeldungen</h2>
+      <p>Für allgemeine Fragen, App-Store-Support oder private Hinweise schreib mir gern eine E-Mail. Für reproduzierbare Bugs oder Feature-Wünsche sind die jeweiligen Issue Tracker der schnellste Weg.</p>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="label">E-Mail-Support</div>
+          <div class="val"><span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span></div>
+        </div>
+        <div class="contact-card">
+          <div class="label">IntelliJ Helix Issues</div>
+          <div class="val"><a href="https://github.com/Toshi68k/t68k-intellij-helix/issues" target="_blank" rel="noopener">GitHub Issues &rarr;</a></div>
+        </div>
+        <div class="contact-card">
+          <div class="label">Fish Helix Issues</div>
+          <div class="val"><a href="https://github.com/Toshi68k/t68k-fish-helix/issues" target="_blank" rel="noopener">GitHub Issues &rarr;</a></div>
+        </div>
+      </div>
+
+      <h2 id="intellij-helix">T68k IntelliJ Helix — Kurze Hilfe</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Tasten kollidieren oder verhalten sich nicht wie in Helix.</summary>
+          <div class="faq-answer">
+            <p>Stelle sicher, dass <strong>IdeaVim</strong> deaktiviert oder deinstalliert ist — beide Plugins fangen dieselben Editor-Tasten ab und können nicht parallel laufen.</p>
+              <p>Über <code>:toggle-helix</code> in der Befehlspalette oder die Aktion <code>Helix: Toggle Helix Mode</code> lässt sich Helix jederzeit umschalten.</p>
+          </div>
+        </details>
+      </div>
+
+      <h2 id="fish-helix">T68k Fish Helix — Kurze Hilfe</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Die Tastenkombinationen werden nicht geladen oder verhalten sich unerwartet.</summary>
+          <div class="faq-answer">
+            <p>Stelle sicher, dass du <strong>Fish Shell 4.5+</strong> nutzt — das Plugin benötigt den Rust-Core von Fish und modale <code>get-key</code>-Wildcards.</p>
+              <p>Mehrzeilige Prompts wie <strong>Tide</strong>, <strong>Starship</strong> und <strong>Hydro</strong> werden automatisch erkannt; in Tide lässt sich direkt das <code>vi_mode</code>-Item einbinden.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Thorsten Titze (Toshi68k)</span>
+      <div class="footer-links">
+        <a href="../../de/">start</a>
+        <a href="../../de/privacy/">datenschutz</a>
+        <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="status-bar" aria-hidden="true">
+    <div class="status-left">
+      <span class="mode-pill">NOR</span>
+      <span>t68k/de/support/index.html</span>
+    </div>
+    <div class="status-right">
+      <span class="status-hide-sm">0% Telemetrie</span>
+      <span>Japan</span>
+    </div>
+  </div>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

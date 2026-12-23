@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>T68k — Native macOS-, iOS- &amp; Entwickler-Tools von Thorsten Titze</title>
+  <meta name="description" content="Schnelle, native macOS-, iOS- und Entwickler-Tools von Thorsten Titze (Toshi68k) in Japan — ohne Telemetrie und ohne Ballast.">
+  <link rel="alternate" hreflang="en" href="https://t68k.titze.jp/">
+  <link rel="alternate" hreflang="de" href="https://t68k.titze.jp/de/">
+  <link rel="alternate" hreflang="ja" href="https://t68k.titze.jp/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../de/">
+        <span class="brand-mark">T68k</span>
+        <span class="brand-path">~/de/</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#tools">tools</a>
+        <a href="#about">über</a>
+        <a href="../de/support/">support</a>
+        <a href="../de/privacy/">datenschutz</a>
+        <span class="lang-switch" aria-label="Language"><a href="../" hreflang="en">en</a><span class="lang-sep" aria-hidden="true">/</span><a href="../de/" hreflang="de" aria-current="true">de</a><span class="lang-sep" aria-hidden="true">/</span><a href="../ja/" hreflang="ja">ja</a></span>
+        <button class="theme-btn" id="theme-toggle" type="button" data-light="hell" data-dark="dunkel" aria-label="Toggle color theme">dunkel</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Toshi68k · Unabhängige Software · Japan</span>
+        <h1>Schnelle, native Tools.<br>Keine Telemetrie, kein Ballast.</h1>
+        <p class="hero-lead">Local-first und mit Sorgfalt gebaut — praktische Tools, die dir nicht im Weg stehen.</p>
+        <div class="hero-meta">
+          <span class="pill pill-accent">0% Telemetrie</span>
+          <span class="pill">Keine Werbung oder Tracker</span>
+          <span class="pill">macOS · iOS · Entwickler</span>
+          <span class="pill"><span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tools">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Tools</h2>
+          <span class="section-sub">2 aktive Projekte</span>
+        </div>
+
+        <div class="tools-grid">
+          <article class="tool-card" id="intellij-helix">
+            <div class="tool-top">
+              <div class="tool-heading">
+                <div class="tool-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M7 9h5M7 13h10M7 17h3"/><rect x="13" y="7.5" width="3" height="3" fill="currentColor" stroke="none"/></svg>
+                </div>
+                <div>
+                  <h3>T68k IntelliJ Helix</h3>
+                  <p class="tool-tagline">Selection-first Helix-Editing & Extras für IntelliJ IDEA</p>
+                </div>
+              </div>
+              <div class="tool-badges">
+                <span class="pill pill-accent">IntelliJ 2025.1+</span>
+                <span class="pill pill-green">MIT-Lizenz</span>
+                <span class="pill">Open Source</span>
+              </div>
+            </div>
+
+            <p class="tool-desc">Mehr als nur eine Keymap: Bringt den authentischen Selection-first-Workflow von Helix direkt in JetBrains-IDEs — nativ angebunden an IntelliJs AST-Navigation, Diagnostics, Multi-Caret-Engine und Refactorings.</p>
+
+            <ul class="tool-features">
+              <li>Native Multi-Caret-Bewegungen &amp; Textobjekte</li>
+              <li>Dynamische Which-Key-Hinweise &amp; <code>:</code>-Befehlspalette</li>
+              <li>Konfiguration via <code>intellij.toml</code> mit Live-Reload</li>
+              <li>Farbcodierte Modus-Anzeige, gefärbter Cursor &amp; Flash-on-Yank</li>
+            </ul>
+
+            <div class="tool-links">
+              <a class="link-btn" href="https://github.com/Toshi68k/t68k-intellij-helix" target="_blank" rel="noopener">GitHub-Repo &rarr;</a>
+              <a href="https://github.com/Toshi68k/t68k-intellij-helix/issues" target="_blank" rel="noopener">Issues</a>
+              <a href="https://github.com/Toshi68k/t68k-intellij-helix/releases" target="_blank" rel="noopener">Releases</a>
+              <a href="https://plugins.jetbrains.com/plugin/34859-helix-keymap-t68k-" target="_blank" rel="noopener">JetBrains Marketplace</a>
+            </div>
+          </article>
+
+          <article class="tool-card" id="fish-helix">
+            <div class="tool-top">
+              <div class="tool-heading">
+                <div class="tool-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><rect x="2.5" y="4" width="19" height="16" rx="1"/><path d="M6.5 9.5l3 2.5-3 2.5"/><path d="M11.5 14.5h5"/></svg>
+                </div>
+                <div>
+                  <h3>T68k Fish Helix</h3>
+                  <p class="tool-tagline">Selection-first Helix-Editing für die Fish Shell</p>
+                </div>
+              </div>
+              <div class="tool-badges">
+                <span class="pill pill-accent">Fish 4.5+</span>
+                <span class="pill pill-green">MIT-Lizenz</span>
+                <span class="pill">Open Source</span>
+              </div>
+            </div>
+
+            <p class="tool-desc">Authentisches Helix-Editing auf der Kommandozeile ohne Vim-Kompromisse. Bewegungen wählen zuerst aus (<code>wd</code>, <code>wc</code>, <code>wy</code>) — inklusive Surround-Aktionen, Textobjekten, dynamischem Cursor und Unterstützung für mehrzeilige Prompts.</p>
+
+            <div class="cmd-bar">
+              <span class="cmd-text"><span class="cmd-prompt">$</span>fisher install Toshi68k/t68k-fish-helix</span>
+              <button class="copy-btn" type="button" data-copy="fisher install Toshi68k/t68k-fish-helix" data-copied="kopiert">kopieren</button>
+            </div>
+
+            <ul class="tool-features">
+              <li>Selection-first-Bewegungen (<code>noun &rarr; verb</code>) &amp; Zähler-Präfixe</li>
+              <li>Surround &amp; Textobjekte (<code>ms</code>, <code>mr</code>, <code>md</code>, <code>mi</code>, <code>ma</code>)</li>
+              <li>Sprungbewegungen (<code>f</code>/<code>t</code>/<code>F</code>/<code>T</code>) mit <code>Alt+.</code>-Wiederholung</li>
+              <li>Cursor-Morphing &amp; kompatibel mit Tide, Starship und Hydro</li>
+            </ul>
+
+            <div class="tool-links">
+              <a class="link-btn" href="https://github.com/Toshi68k/t68k-fish-helix" target="_blank" rel="noopener">GitHub-Repo &rarr;</a>
+              <a href="https://github.com/Toshi68k/t68k-fish-helix/issues" target="_blank" rel="noopener">Issues</a>
+              <a href="https://github.com/Toshi68k/t68k-fish-helix/releases" target="_blank" rel="noopener">Releases</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Über mich</h2>
+          <span class="section-sub">Thorsten Titze (Toshi68k)</span>
+        </div>
+        <div class="about-box">
+          <img class="about-avatar" src="../avatar.webp" width="112" height="112" alt="Thorsten Titze (Toshi68k)">
+          <div class="about-text">
+            <p>Ich bin <strong>Thorsten Titze</strong> (<code>Toshi68k</code>), Softwareentwickler in Japan. Ich baue schnelle, native Tools für macOS, iOS und die Entwicklung — meistens zuerst für den eigenen Bedarf und dann sauber aufbereitet für andere, ohne Telemetrie oder Ballast.</p>
+            <p>Für Fehlermeldungen oder Feature-Wünsche nutze bitte den jeweiligen Issue Tracker. Für allgemeine Fragen oder App-Store-Support erreichst du mich unter <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Thorsten Titze (Toshi68k)</span>
+      <div class="footer-links">
+        <a href="https://github.com/Toshi68k" target="_blank" rel="noopener">github</a>
+        <a href="../de/support/">support</a>
+        <a href="../de/privacy/">datenschutz</a>
+        <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="status-bar" aria-hidden="true">
+    <div class="status-left">
+      <span class="mode-pill">NOR</span>
+      <span>t68k/de/index.html</span>
+    </div>
+    <div class="status-right">
+      <span class="status-hide-sm">0% Telemetrie</span>
+      <span>Japan</span>
+    </div>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    rect { fill: #f6f5f1; stroke: #b6b1a4; }
+    text { fill: #0b7a8a; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #181c22; stroke: #2c333e; }
+      text { fill: #22b8cf; }
+    }
+  </style>
+  <rect x="2" y="2" width="60" height="60" rx="10" stroke-width="4"/>
+  <text x="32" y="39" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="800" letter-spacing="-0.8">T68k</text>
+</svg>
