@@ -129,8 +129,7 @@ kbd {
 .header-inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
+  gap: 1.15rem;
   min-height: 3.75rem;
   flex-wrap: wrap;
 }
@@ -139,12 +138,14 @@ kbd {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
+  margin-right: auto;
   font-family: var(--font-mono);
   font-weight: 700;
   font-size: 0.95rem;
   color: var(--ink);
   border-bottom: none;
   letter-spacing: 0.02em;
+  white-space: nowrap;
 }
 
 .brand:hover {
@@ -181,6 +182,14 @@ kbd {
 .site-nav a {
   color: var(--ink-muted);
   padding: 0.2rem 0;
+  white-space: nowrap;
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-shrink: 0;
 }
 
 .site-nav a:hover,
@@ -200,6 +209,7 @@ kbd {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background: var(--surface);
+  white-space: nowrap;
 }
 
 .lang-switch a {
@@ -232,6 +242,7 @@ kbd {
   border-radius: var(--radius);
   padding: 0.25rem 0.55rem;
   cursor: pointer;
+  white-space: nowrap;
   transition: color 0.15s ease, border-color 0.15s ease;
 }
 
@@ -824,6 +835,33 @@ kbd {
   padding: 0.05rem 0.45rem;
   border-radius: 2px;
   letter-spacing: 0.05em;
+}
+
+@media (max-width: 680px) {
+  .header-inner {
+    gap: 0.55rem 0.75rem;
+    padding-top: 0.65rem;
+    padding-bottom: 0.55rem;
+    min-height: auto;
+  }
+
+  .brand {
+    order: 1;
+  }
+
+  .header-controls {
+    order: 2;
+    gap: 0.45rem;
+  }
+
+  .site-nav {
+    order: 3;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--border);
+  }
 }
 
 @media (max-width: 600px) {
