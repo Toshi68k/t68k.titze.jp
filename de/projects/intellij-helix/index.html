@@ -57,8 +57,8 @@
     <div class="container doc-body project-body">
       <div class="project-overview">
         <p class="project-lead">Mehr als nur eine Keymap: <strong>T68k IntelliJ Helix</strong> bringt den authentischen Selection-first-Workflow von Helix direkt in JetBrains-IDEs (IntelliJ 2025.1+) — nativ angebunden an IntelliJs AST-Navigation, Diagnostics, Multi-Caret-Engine und Refactorings.</p>
-        <p>Bewegungen wählen zuerst aus, ergänzt durch dynamische Which-Key-Hinweise, eine <code>:</code>-Befehlspalette, eine farbcodierte Modus-Anzeige, einen gefärbten Cursor und kurzes Aufblinken beim Yank, damit du den aktuellen Modus immer sofort im Blick hast.</p>
-        <p>Konfiguriert wird alles über <code>intellij.toml</code> mit Live-Reload und eigenen Rebinds. Über <code>:toggle-helix</code> lässt sich der Helix-Modus jederzeit umschalten — Open Source unter MIT-Lizenz, komplett ohne Telemetrie.</p>
+        <p>Bewegungen wählen zuerst aus. Dazu gibt es dynamische Which-Key-Hinweise, eine <code>:</code>-Befehlspalette, eine farbcodierte Modus-Anzeige, einen gefärbten Cursor und kurzes Aufblinken beim Yank — so weißt du immer, in welchem Modus du gerade bist.</p>
+        <p>Alles lässt sich über <code>intellij.toml</code> mit Live-Reload und eigenen Tastenzuordnungen anpassen. Über <code>:toggle-helix</code> schaltest du den Helix-Modus jederzeit um — Open Source unter MIT-Lizenz, komplett ohne Telemetrie.</p>
       </div>
 
       <div class="tool-links project-links">
@@ -72,7 +72,7 @@
       <ul class="tool-features project-features">
         <li>Native Multi-Caret-Bewegungen &amp; Textobjekte über IntelliJs <code>CaretModel</code> &amp; <code>SelectionModel</code></li>
         <li>Helix-nativer Global-Search-Picker (<code>Space + /</code>, <code>:grep</code>) mit Live-Vorschau &amp; Glob-Filtern</li>
-        <li>Dynamische Which-Key-Hinweise &amp; <code>:</code>-Befehlspalette mit <code>Ctrl+r &lt;reg&gt;</code>-Register-Einfügung</li>
+        <li>Dynamische Which-Key-Hinweise &amp; <code>:</code>-Befehlspalette (Register einfügen per <code>Ctrl+r &lt;reg&gt;</code>)</li>
         <li>Konfiguration via <code>intellij.toml</code> mit Live-Reload (lässt deine CLI-<code>config.toml</code> unberührt)</li>
         <li>Farbcodierte Modus-Anzeige (<code>NOR</code>/<code>INS</code>/<code>SEL</code>), gefärbter Cursor, Modus-Formen &amp; Flash-on-Yank</li>
         <li>PSI-basiertes Split/Join (<code>Space + m S</code>/<code>J</code>), Sibling-Swap &amp; Jump-Badges (<code>gw</code>/<code>gW</code>)</li>
@@ -84,7 +84,7 @@
       <ol class="project-steps">
         <li>Deaktiviere oder deinstalliere zuerst <strong>IdeaVim</strong> — beide Plugins fangen dieselben Editor-Tasten ab und können nicht parallel laufen.</li>
         <li>Öffne <strong>Settings / Preferences &rarr; Plugins &rarr; Marketplace</strong>, suche nach <strong>Helix Keymap (T68k)</strong> und klicke auf <strong>Install</strong>.</li>
-        <li>Starte die IDE nach Aufforderung neu. Alternativ kannst du das <code>.zip</code> aus den GitHub Releases laden und über <strong>Install Plugin from Disk&hellip;</strong> installieren.</li>
+        <li>Starte die IDE danach neu. Alternativ kannst du das <code>.zip</code> aus den GitHub Releases laden und über <strong>Install Plugin from Disk&hellip;</strong> installieren.</li>
         <li>Optional: Passe Tastenkombinationen und <code>[editor]</code>-Optionen in <code>~/.config/helix/intellij.toml</code> an (automatischer Reload beim Speichern).</li>
       </ol>
 

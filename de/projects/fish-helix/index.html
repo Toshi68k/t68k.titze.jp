@@ -57,8 +57,8 @@
     <div class="container doc-body project-body">
       <div class="project-overview">
         <p class="project-lead"><strong>T68k Fish Helix</strong> bringt authentisches Helix-Editing auf die Kommandozeile von Fish Shell 4.5+ — ohne Vim-Kompromisse. Das Plugin baut auf dem Rust-Core von Fish und modalen <code>get-key</code>-Wildcards auf und folgt konsequent dem <code>noun &rarr; verb</code>-Workflow.</p>
-        <p>Bewegungen wählen zuerst aus (<code>wd</code>, <code>wc</code>, <code>wy</code>), ergänzt durch Zähler-Präfixe, Surround- und Textobjekt-Aktionen (<code>ms</code>, <code>mr</code>, <code>md</code>, <code>mi</code>, <code>ma</code>) sowie <code>f</code>/<code>t</code>/<code>F</code>/<code>T</code>-Sprungbewegungen mit <code>Alt+.</code>-Wiederholung.</p>
-        <p>Dynamisches Cursor-Morphing zeigt den aktiven Modus klar an, und mehrzeilige Prompts wie <strong>Tide</strong>, <strong>Starship</strong> und <strong>Hydro</strong> werden automatisch erkannt. Installation direkt über Fisher — Open Source unter MIT-Lizenz, ohne Telemetrie.</p>
+        <p>Bewegungen wählen zuerst aus (<code>wd</code>, <code>wc</code>, <code>wy</code>). Dazu kommen Zähler-Präfixe, Surround- und Textobjekt-Aktionen (<code>ms</code>, <code>mr</code>, <code>md</code>, <code>mi</code>, <code>ma</code>) sowie <code>f</code>/<code>t</code>/<code>F</code>/<code>T</code>-Sprungbewegungen mit <code>Alt+.</code>-Wiederholung.</p>
+        <p>Die wechselnde Cursorform zeigt den aktiven Modus sofort an, und mehrzeilige Prompts wie <strong>Tide</strong>, <strong>Starship</strong> und <strong>Hydro</strong> werden automatisch erkannt. Installation direkt über Fisher — Open Source unter MIT-Lizenz, ohne Telemetrie.</p>
       </div>
       <div class="cmd-bar project-cmd">
         <span class="cmd-text"><span class="cmd-prompt">$</span>fisher install Toshi68k/t68k-fish-helix</span>
@@ -79,15 +79,15 @@
         <li>Surround &amp; Shell-Textobjekte (<code>ms</code>, <code>mr</code>, <code>md</code>, <code>mi</code>/<code>ma</code> inkl. <code>a</code> Argument, <code>m</code> Paar, <code>p</code>, <code>g</code>)</li>
         <li>Sprungbewegungen (<code>f</code>/<code>t</code>/<code>F</code>/<code>T</code>, <code>f&lt;Enter&gt;</code>/<code>F&lt;Enter&gt;</code>) mit <code>Alt+.</code> &amp; <code>Alt+,</code> rückwärts</li>
         <li>Formatierung (<code>=</code> via <code>fish_indent</code>), Einrückung (<code>&gt;</code>/<code>&lt;</code>), Groß/Klein (<code>~</code>) &amp; <code>Ctrl-a</code>/<code>Ctrl-x</code></li>
-        <li>Cursor-Morphing (<code>NOR</code> Block, <code>INS</code> Strich, <code>SEL</code> Unterstrich) &amp; UTF-8 <code>r&lt;char&gt;</code></li>
+        <li>Wechselnde Cursorform (<code>NOR</code> Block, <code>INS</code> Strich, <code>SEL</code> Unterstrich) &amp; UTF-8 <code>r&lt;char&gt;</code></li>
         <li>Automatische Erkennung mehrzeiliger Prompts (<strong>Tide</strong> <code>vi_mode</code>, <strong>Starship</strong>, <strong>Hydro</strong>)</li>
       </ul>
 
       <h2>Schnellstart</h2>
       <ol class="project-steps">
-        <li>Stelle sicher, dass <strong>Fish Shell 4.5+</strong> installiert ist (für den Rust-Core und modale <code>get-key</code>-Wildcards).</li>
-        <li>Installiere per <strong>Fisher</strong> mit <code>fisher install Toshi68k/t68k-fish-helix</code> (auch Oh My Fish &amp; manuelles Sourcing).</li>
-        <li>Öffne eine neue Fish-Sitzung — mehrzeilige Prompts wie <strong>Tide</strong>, <strong>Starship</strong> und <strong>Hydro</strong> werden automatisch erkannt.</li>
+        <li>Du brauchst <strong>Fish Shell 4.5+</strong> (für den Rust-Core und modale <code>get-key</code>-Wildcards).</li>
+        <li>Installiere das Plugin per <strong>Fisher</strong> mit <code>fisher install Toshi68k/t68k-fish-helix</code> (Oh My Fish und manuelles Einbinden werden ebenfalls unterstützt).</li>
+        <li>Öffne danach eine neue Fish-Sitzung — mehrzeilige Prompts wie <strong>Tide</strong>, <strong>Starship</strong> und <strong>Hydro</strong> werden automatisch erkannt.</li>
       </ol>
 
       <h2>Kurzreferenz</h2>
@@ -99,7 +99,7 @@
           <tr><td><code>w</code> / <code>b</code> / <code>e</code></td><td>Zum nächsten Wortanfang / vorigen Anfang / Wortende auswählen</td></tr>
           <tr><td><code>x</code> / <code>X</code> / <code>%</code></td><td>Zeile wählen / auf Zeilengrenzen erweitern / Puffer wählen</td></tr>
           <tr><td><code>ms&lt;c&gt;</code> / <code>mr&lt;o&gt;&lt;n&gt;</code> / <code>md&lt;c&gt;</code></td><td>Begrenzer hinzufügen / ersetzen / löschen</td></tr>
-          <tr><td><code>mi&lt;a&gt;</code> / <code>ma&lt;a&gt;</code></td><td>Innerhalb / inklusive Shell-Arg, Paar (<code>m</code>), Absatz (<code>p</code>) oder Puffer (<code>g</code>)</td></tr>
+          <tr><td><code>mi&lt;a&gt;</code> / <code>ma&lt;a&gt;</code></td><td>Innerhalb oder samt Shell-Argument, Paar (<code>m</code>), Absatz (<code>p</code>) oder Puffer (<code>g</code>)</td></tr>
           <tr><td><code>"ay</code> / <code>"ap</code> / <code>"+y</code></td><td>Benannte Register &amp; Zwischenablage (<code>&lt;space&gt;"</code> zum Anzeigen)</td></tr>
           <tr><td><code>=</code> / <code>Ctrl-a</code> / <code>Ctrl-x</code></td><td>Mit <code>fish_indent</code> formatieren / Zahl erhöhen / verringern</td></tr>
           <tr><td><code>f&lt;c&gt;</code> / <code>Alt+.</code> / <code>Alt+,</code></td><td>Zu Zeichen springen / wiederholen / rückwärts wiederholen</td></tr>
