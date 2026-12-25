@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>T68k IntelliJ Helix — T68k</title>
+  <meta name="description" content="Selection-first Helix modal editing &amp; power tools for IntelliJ IDEA">
+  <link rel="alternate" hreflang="en" href="https://t68k.titze.jp/projects/intellij-helix/">
+  <link rel="alternate" hreflang="de" href="https://t68k.titze.jp/de/projects/intellij-helix/">
+  <link rel="alternate" hreflang="ja" href="https://t68k.titze.jp/ja/projects/intellij-helix/">
+  <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/projects/intellij-helix/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="stylesheet" href="../../styles.css?v=3582762d">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">T68k</span>
+        <span class="brand-path">~/projects/intellij-helix</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../../#tools">tools</a>
+        <a href="../../#about">about</a>
+        <a href="../../support/">support</a>
+        <a href="../../privacy/">privacy</a>
+      </nav>
+      <div class="header-controls">
+        <span class="lang-switch" aria-label="Language"><a href="../../projects/intellij-helix/" hreflang="en" aria-current="true">en</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../de/projects/intellij-helix/" hreflang="de">de</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../ja/projects/intellij-helix/" hreflang="ja">ja</a></span>
+        <button class="theme-btn" id="theme-toggle" type="button" data-light="light" data-dark="dark" aria-label="Toggle color theme">dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-header">
+      <div class="container">
+        <a class="back-link" href="../../#tools">&larr; All tools</a>
+        <div class="project-hero">
+          <div class="tool-icon tool-icon-lg" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M7 9h5M7 13h10M7 17h3"/><rect x="13" y="7.5" width="3" height="3" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <div class="project-hero-text">
+            <h1>T68k IntelliJ Helix</h1>
+            <p class="tool-tagline">Selection-first Helix modal editing & power tools for IntelliJ IDEA</p>
+            <div class="tool-badges">
+              <span class="pill pill-accent">IntelliJ 2025.1+</span>
+              <span class="pill pill-green">MIT License</span>
+              <span class="pill">Open Source</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container doc-body project-body">
+      <div class="project-overview">
+        <p class="project-lead">More than just a keymap: <strong>T68k IntelliJ Helix</strong> brings the authentic Helix selection-first workflow directly into JetBrains IDEs (IntelliJ 2025.1+), wired natively to IntelliJ's AST navigation, diagnostics, multi-caret engine, and refactoring actions.</p>
+        <p>Motions select before you act, paired with dynamic Which-Key hints, a <code>:</code> command palette, a color-coded mode pill, cursor tint, and flash-on-yank feedback so you always know which mode you're in without leaving the keyboard.</p>
+        <p>Everything is configured in a live-reloading <code>intellij.toml</code> file with custom rebinds—and you can toggle Helix mode on or off anytime via <code>:toggle-helix</code>. Open source under the MIT License with zero telemetry.</p>
+      </div>
+
+      <div class="tool-links project-links">
+        <a class="link-btn" href="https://github.com/Toshi68k/t68k-intellij-helix" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
+        <a href="https://github.com/Toshi68k/t68k-intellij-helix/issues" target="_blank" rel="noopener">Issues</a>
+        <a href="https://github.com/Toshi68k/t68k-intellij-helix/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="https://plugins.jetbrains.com/plugin/34859-helix-keymap-t68k-" target="_blank" rel="noopener">JetBrains Marketplace</a>
+      </div>
+
+      <h2>Highlights</h2>
+      <ul class="tool-features project-features">
+        <li>Native multi-caret motions &amp; text objects via IntelliJ's <code>CaretModel</code> &amp; <code>SelectionModel</code></li>
+        <li>Helix-native live global search picker (<code>Space + /</code>, <code>:grep</code>) with inline preview &amp; glob filters</li>
+        <li>Dynamic Which-Key hints &amp; <code>:</code> command palette with <code>Ctrl+r &lt;reg&gt;</code> register insertion</li>
+        <li>Live-reloading <code>intellij.toml</code> config &amp; rebinds (leaves CLI Helix <code>config.toml</code> untouched)</li>
+        <li>Color-coded mode pill (<code>NOR</code>/<code>INS</code>/<code>SEL</code>), cursor tint, per-mode shapes &amp; flash-on-yank</li>
+        <li>PSI-aware Split/Join (<code>Space + m S</code>/<code>J</code>), sibling swap &amp; jump badges (<code>gw</code>/<code>gW</code>)</li>
+        <li>Local History Undo Timeline (<code>Space + U</code>, <code>:undotree</code>) &amp; time-based <code>:earlier</code>/<code>:later</code></li>
+        <li>Optional modal navigation in Tool Windows (<code>j</code>/<code>k</code>/<code>h</code>/<code>l</code>, <code>Space</code> switcher, <code>Ctrl+w</code> focus)</li>
+      </ul>
+
+      <h2>Quick Start</h2>
+      <ol class="project-steps">
+        <li>Disable or uninstall <strong>IdeaVim</strong> first—both plugins intercept the same raw editor key events and cannot run concurrently.</li>
+        <li>Open <strong>Settings / Preferences &rarr; Plugins &rarr; Marketplace</strong>, search for <strong>Helix Keymap (T68k)</strong>, and click <strong>Install</strong>.</li>
+        <li>Restart the IDE when prompted. For manual installs, download the <code>.zip</code> from GitHub Releases and choose <strong>Install Plugin from Disk&hellip;</strong>.</li>
+        <li>Optional: customize bindings and <code>[editor]</code> options in <code>~/.config/helix/intellij.toml</code> (reloads automatically on save).</li>
+      </ol>
+
+      <h2>Quick Reference</h2>
+      <table class="summary-table">
+        <thead>
+          <tr><th>Key / Command</th><th>Action</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>gw</code> / <code>gW</code></td><td>Jump to word badge / sticky multi-caret word jump</td></tr>
+          <tr><td><code>Space + /</code> or <code>:grep</code></td><td>Live global search picker with preview &amp; file-glob filter</td></tr>
+          <tr><td><code>Space + U</code> / <code>:earlier 5m</code></td><td>Undo Timeline diff popup / time-based undo</td></tr>
+          <tr><td><code>Space + m S</code> / <code>J</code></td><td>PSI-aware Split / Join parameters, collections &amp; blocks</td></tr>
+          <tr><td><code>Ctrl+r &lt;reg&gt;</code></td><td>Insert register contents in prompts &amp; <code>:</code> palette</td></tr>
+          <tr><td><code>:toggle-helix</code></td><td>Toggle Helix mode globally on or off</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Troubleshooting &amp; FAQ</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Keys conflict or don't behave like Helix.</summary>
+          <div class="faq-answer">
+            <p>Make sure <strong>IdeaVim</strong> is disabled or uninstalled—both plugins intercept the same raw editor key events and cannot run concurrently.</p>
+            <p>You can toggle Helix globally anytime via <code>:toggle-helix</code> in the Command Palette or the <code>Helix: Toggle Helix Mode</code> action.</p>
+          </div>
+        </details>
+      </div>
+      <p class="project-meta-links">
+        <a href="../../support/#intellij-helix">All support &amp; FAQ &rarr;</a>
+        <span class="lang-sep" aria-hidden="true">&middot;</span>
+        <a href="../../privacy/">Privacy policy</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Thorsten Titze (Toshi68k)</span>
+      <div class="footer-links">
+        <a href="../../">home</a>
+        <a href="../../support/">support</a>
+        <a href="../../privacy/">privacy</a>
+        <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="status-bar" aria-hidden="true">
+    <div class="status-left">
+      <span class="mode-pill">NOR</span>
+      <span>t68k/projects/intellij-helix/index.html</span>
+    </div>
+    <div class="status-right">
+      <span class="status-hide-sm">0% telemetry</span>
+      <span>Japan</span>
+    </div>
+  </div>
+
+  <script src="../../script.js?v=4aefd55a"></script>
+</body>
+</html>

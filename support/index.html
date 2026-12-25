@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/support/">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../styles.css?v=3582762d">
 </head>
 <body>
   <header class="site-header">
@@ -61,24 +61,24 @@
         </div>
       </div>
 
+
       <h2 id="intellij-helix">T68k IntelliJ Helix — Quick Troubleshooting</h2>
       <div class="faq-list">
         <details class="faq-item">
           <summary>Keys conflict or don't behave like Helix.</summary>
           <div class="faq-answer">
             <p>Make sure <strong>IdeaVim</strong> is disabled or uninstalled—both plugins intercept the same raw editor key events and cannot run concurrently.</p>
-              <p>You can toggle Helix globally anytime via <code>:toggle-helix</code> in the Command Palette or the <code>Helix: Toggle Helix Mode</code> action.</p>
+            <p>You can toggle Helix globally anytime via <code>:toggle-helix</code> in the Command Palette or the <code>Helix: Toggle Helix Mode</code> action.</p>
           </div>
         </details>
       </div>
-
       <h2 id="fish-helix">T68k Fish Helix — Quick Troubleshooting</h2>
       <div class="faq-list">
         <details class="faq-item">
           <summary>Keybindings fail to load or behave unexpectedly.</summary>
           <div class="faq-answer">
             <p>Ensure you are running <strong>Fish Shell 4.5+</strong>—the plugin relies on Fish's Rust core and <code>get-key</code> modal wildcards.</p>
-              <p>Multi-line prompts like <strong>Tide</strong>, <strong>Starship</strong>, and <strong>Hydro</strong> are auto-detected; for Tide, you can integrate directly with its <code>vi_mode</code> item.</p>
+            <p>Multi-line prompts like <strong>Tide</strong>, <strong>Starship</strong>, and <strong>Hydro</strong> are auto-detected; for Tide, you can integrate directly with its <code>vi_mode</code> item.</p>
           </div>
         </details>
       </div>
@@ -107,6 +107,6 @@
     </div>
   </div>
 
-  <script src="../script.js"></script>
+  <script src="../script.js?v=4aefd55a"></script>
 </body>
 </html>

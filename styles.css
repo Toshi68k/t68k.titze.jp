@@ -407,6 +407,134 @@ kbd {
   margin: 0 0 0.15rem;
 }
 
+.tool-title-link {
+  color: var(--ink);
+  border-bottom: none;
+}
+
+.tool-title-link:hover {
+  color: var(--accent);
+  border-bottom: none;
+}
+
+.back-link {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  margin-bottom: 1rem;
+}
+
+.back-link:hover {
+  color: var(--ink);
+}
+
+.project-hero {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.1rem;
+}
+
+.tool-icon-lg {
+  width: 52px;
+  height: 52px;
+}
+
+.project-hero-text h1 {
+  margin: 0 0 0.25rem;
+}
+
+.project-hero-text .tool-tagline {
+  margin-bottom: 0.75rem;
+}
+
+.project-body {
+  max-width: var(--max-w);
+}
+
+.project-overview {
+  max-width: 72ch;
+}
+
+.project-overview p:first-child {
+  margin-top: 0;
+}
+
+.project-lead {
+  font-size: 1.02rem;
+}
+
+.project-cmd {
+  margin: 1.25rem 0;
+}
+
+.project-links {
+  border-top: none;
+  padding-top: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.project-features {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.45rem 1.5rem;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+.project-steps {
+  padding-left: 1.3rem;
+  margin: 0.5rem 0 1.25rem;
+  max-width: 72ch;
+}
+
+.project-steps li {
+  margin-bottom: 0.4rem;
+}
+
+.screenshots-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 0.75rem 0 1.5rem;
+}
+
+.screenshot-card {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.screenshot-card a {
+  display: block;
+  border-bottom: none;
+}
+
+.screenshot-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.screenshot-card figcaption {
+  padding: 0.55rem 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  border-top: 1px solid var(--border);
+}
+
+.project-meta-links {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  margin-top: 1.5rem;
+}
+
 .tool-tagline {
   margin: 0;
   font-size: 0.88rem;

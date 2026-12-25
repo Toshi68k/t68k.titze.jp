@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>T68k Fish Helix — T68k</title>
+  <meta name="description" content="Selection-first Helix modal editing for the Fish shell">
+  <link rel="alternate" hreflang="en" href="https://t68k.titze.jp/projects/fish-helix/">
+  <link rel="alternate" hreflang="de" href="https://t68k.titze.jp/de/projects/fish-helix/">
+  <link rel="alternate" hreflang="ja" href="https://t68k.titze.jp/ja/projects/fish-helix/">
+  <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/projects/fish-helix/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="stylesheet" href="../../styles.css?v=3582762d">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">T68k</span>
+        <span class="brand-path">~/projects/fish-helix</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../../#tools">tools</a>
+        <a href="../../#about">about</a>
+        <a href="../../support/">support</a>
+        <a href="../../privacy/">privacy</a>
+      </nav>
+      <div class="header-controls">
+        <span class="lang-switch" aria-label="Language"><a href="../../projects/fish-helix/" hreflang="en" aria-current="true">en</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../de/projects/fish-helix/" hreflang="de">de</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../ja/projects/fish-helix/" hreflang="ja">ja</a></span>
+        <button class="theme-btn" id="theme-toggle" type="button" data-light="light" data-dark="dark" aria-label="Toggle color theme">dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-header">
+      <div class="container">
+        <a class="back-link" href="../../#tools">&larr; All tools</a>
+        <div class="project-hero">
+          <div class="tool-icon tool-icon-lg" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><rect x="2.5" y="4" width="19" height="16" rx="1"/><path d="M6.5 9.5l3 2.5-3 2.5"/><path d="M11.5 14.5h5"/></svg>
+          </div>
+          <div class="project-hero-text">
+            <h1>T68k Fish Helix</h1>
+            <p class="tool-tagline">Selection-first Helix modal editing for the Fish shell</p>
+            <div class="tool-badges">
+              <span class="pill pill-accent">Fish 4.5+</span>
+              <span class="pill pill-green">MIT License</span>
+              <span class="pill">Open Source</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container doc-body project-body">
+      <div class="project-overview">
+        <p class="project-lead"><strong>T68k Fish Helix</strong> brings authentic Helix command-line editing to Fish Shell 4.5+ with zero Vim compromises. Built on Fish's Rust core and modal <code>get-key</code> wildcards, it keeps the terminal responsive while following Helix's <code>noun &rarr; verb</code> workflow.</p>
+        <p>Motions select first (<code>wd</code>, <code>wc</code>, <code>wy</code>), alongside count prefixes, surround and textobject operations (<code>ms</code>, <code>mr</code>, <code>md</code>, <code>mi</code>, <code>ma</code>), and <code>f</code>/<code>t</code>/<code>F</code>/<code>T</code> jump motions with <code>Alt+.</code> repeat.</p>
+        <p>Dynamic cursor morphing keeps modes visually clear, and multi-line prompts such as <strong>Tide</strong>, <strong>Starship</strong>, and <strong>Hydro</strong> are auto-detected. Install with Fisher—open source under the MIT License with zero telemetry.</p>
+      </div>
+      <div class="cmd-bar project-cmd">
+        <span class="cmd-text"><span class="cmd-prompt">$</span>fisher install Toshi68k/t68k-fish-helix</span>
+        <button class="copy-btn" type="button" data-copy="fisher install Toshi68k/t68k-fish-helix" data-copied="copied">copy</button>
+      </div>
+
+      <div class="tool-links project-links">
+        <a class="link-btn" href="https://github.com/Toshi68k/t68k-fish-helix" target="_blank" rel="noopener">GitHub Repo &rarr;</a>
+        <a href="https://github.com/Toshi68k/t68k-fish-helix/issues" target="_blank" rel="noopener">Issues</a>
+        <a href="https://github.com/Toshi68k/t68k-fish-helix/releases" target="_blank" rel="noopener">Releases</a>
+      </div>
+
+      <h2>Highlights</h2>
+      <ul class="tool-features project-features">
+        <li>Selection-first <code>noun &rarr; verb</code> motions (<code>wd</code>, <code>wc</code>, <code>wy</code>) &amp; numeric count prefixes (<code>3w</code>, <code>2x</code>)</li>
+        <li>Zero Vim compromises: <code>x</code> selects lines, <code>%</code> selects buffer, <code>u</code>/<code>U</code> undo/redo, <code>;</code> collapses</li>
+        <li>Full Helix registers (<code>"a</code>–<code>"z</code>, <code>"0</code>–<code>"9</code>, <code>"+</code>/<code>"*</code> clipboard, <code>"_</code>, <code>"/</code>, <code>":</code>, <code>"%</code>)</li>
+        <li>Surround &amp; shell-aware textobjects (<code>ms</code>, <code>mr</code>, <code>md</code>, <code>mi</code>/<code>ma</code> with <code>a</code> arg, <code>m</code> pair, <code>p</code>, <code>g</code>)</li>
+        <li>Jump motions (<code>f</code>/<code>t</code>/<code>F</code>/<code>T</code>, <code>f&lt;Enter&gt;</code>/<code>F&lt;Enter&gt;</code>) with <code>Alt+.</code> &amp; <code>Alt+,</code> reverse repeat</li>
+        <li>Built-in formatting (<code>=</code> via <code>fish_indent</code>), indent (<code>&gt;</code>/<code>&lt;</code>), case (<code>~</code>) &amp; <code>Ctrl-a</code>/<code>Ctrl-x</code> numbers</li>
+        <li>Cursor morphing (<code>NOR</code> block, <code>INS</code> beam, <code>SEL</code> underline) &amp; UTF-8 <code>r&lt;char&gt;</code> replace</li>
+        <li>Auto-detects multi-line prompts (<strong>Tide</strong> <code>vi_mode</code>, <strong>Starship</strong>, <strong>Hydro</strong>)</li>
+      </ul>
+
+      <h2>Quick Start</h2>
+      <ol class="project-steps">
+        <li>Ensure <strong>Fish Shell 4.5+</strong> is installed (required for Fish's Rust core and <code>get-key</code> modal wildcards).</li>
+        <li>Install via <strong>Fisher</strong> using <code>fisher install Toshi68k/t68k-fish-helix</code> (also supports Oh My Fish and manual sourcing).</li>
+        <li>Open a new Fish session—multi-line prompts like <strong>Tide</strong>, <strong>Starship</strong>, and <strong>Hydro</strong> are auto-detected.</li>
+      </ol>
+
+      <h2>Quick Reference</h2>
+      <table class="summary-table">
+        <thead>
+          <tr><th>Key</th><th>Action</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>w</code> / <code>b</code> / <code>e</code></td><td>Select to next word start / previous start / word end</td></tr>
+          <tr><td><code>x</code> / <code>X</code> / <code>%</code></td><td>Select line / extend to line bounds / select whole buffer</td></tr>
+          <tr><td><code>ms&lt;c&gt;</code> / <code>mr&lt;o&gt;&lt;n&gt;</code> / <code>md&lt;c&gt;</code></td><td>Add / replace / delete surrounding delimiter</td></tr>
+          <tr><td><code>mi&lt;a&gt;</code> / <code>ma&lt;a&gt;</code></td><td>Select inner / around shell arg, pair (<code>m</code>), paragraph (<code>p</code>), or buffer (<code>g</code>)</td></tr>
+          <tr><td><code>"ay</code> / <code>"ap</code> / <code>"+y</code></td><td>Named &amp; system clipboard registers (<code>&lt;space&gt;"</code> to view)</td></tr>
+          <tr><td><code>=</code> / <code>Ctrl-a</code> / <code>Ctrl-x</code></td><td>Format via <code>fish_indent</code> / increment / decrement integer</td></tr>
+          <tr><td><code>f&lt;c&gt;</code> / <code>Alt+.</code> / <code>Alt+,</code></td><td>Jump to char / repeat / repeat in reverse</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Troubleshooting &amp; FAQ</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Keybindings fail to load or behave unexpectedly.</summary>
+          <div class="faq-answer">
+            <p>Ensure you are running <strong>Fish Shell 4.5+</strong>—the plugin relies on Fish's Rust core and <code>get-key</code> modal wildcards.</p>
+            <p>Multi-line prompts like <strong>Tide</strong>, <strong>Starship</strong>, and <strong>Hydro</strong> are auto-detected; for Tide, you can integrate directly with its <code>vi_mode</code> item.</p>
+          </div>
+        </details>
+      </div>
+      <p class="project-meta-links">
+        <a href="../../support/#fish-helix">All support &amp; FAQ &rarr;</a>
+        <span class="lang-sep" aria-hidden="true">&middot;</span>
+        <a href="../../privacy/">Privacy policy</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Thorsten Titze (Toshi68k)</span>
+      <div class="footer-links">
+        <a href="../../">home</a>
+        <a href="../../support/">support</a>
+        <a href="../../privacy/">privacy</a>
+        <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="status-bar" aria-hidden="true">
+    <div class="status-left">
+      <span class="mode-pill">NOR</span>
+      <span>t68k/projects/fish-helix/index.html</span>
+    </div>
+    <div class="status-right">
+      <span class="status-hide-sm">0% telemetry</span>
+      <span>Japan</span>
+    </div>
+  </div>
+
+  <script src="../../script.js?v=4aefd55a"></script>
+</body>
+</html>
