@@ -58,7 +58,7 @@
       <div class="project-overview">
         <p class="project-lead">単なるキーマップにとどまらず、<strong>T68k IntelliJ Helix</strong> は Helix 本来の selection-first 操作を JetBrains IDE（IntelliJ 2025.1+）に統合します。AST ナビゲーション、診断、マルチカーソル、リファクタリングとネイティブに連携します。</p>
         <p>先に選択してから操作するワークフローに加え、動的な Which-Key ヒント、<code>:</code> コマンドパレット、モード別のカラー表示、カーソル色の切り替え、ヤンク時の点滅フィードバックを備えています。</p>
-        <p>設定やキー変更はライブリロード対応の <code>intellij.toml</code> で管理できます。<code>:toggle-helix</code> でいつでもオン / オフを切り替えられ、MIT ライセンスのオープンソース・テレメトリなしです。</p>
+        <p>設定やキー変更はライブリロード対応の <code>intellij.toml</code> で管理できます。<code>:toggle-helix</code> でいつでもオン / オフを切り替えられ、MIT ライセンスのオープンソースでテレメトリは一切ありません。</p>
       </div>
 
       <div class="tool-links project-links">
@@ -77,7 +77,7 @@
         <li>モード別のカラー表示（<code>NOR</code>/<code>INS</code>/<code>SEL</code>）、カーソル色・形状の切り替え、ヤンク時の点滅</li>
         <li>PSI ベースの Split/Join（<code>Space + m S</code>/<code>J</code>）、Sibling Swap、ジャンプバッジ（<code>gw</code>/<code>gW</code>）</li>
         <li>Local History ベースの Undo タイムライン（<code>Space + U</code> / <code>:undotree</code>）&amp; 時間指定 <code>:earlier</code>/<code>:later</code></li>
-        <li>ツールウィンドウのモーダル操作（実験的: <code>j</code>/<code>k</code>/<code>h</code>/<code>l</code>、<code>Space</code> 切替、<code>Ctrl+w</code> フォーカス移動）</li>
+        <li>ツールウィンドウのモーダル操作（オプション: <code>j</code>/<code>k</code>/<code>h</code>/<code>l</code>、<code>Space</code> 切替、<code>Ctrl+w</code> フォーカス移動）</li>
       </ul>
 
       <h2>クイックスタート</h2>
@@ -96,7 +96,7 @@
         <tbody>
           <tr><td><code>gw</code> / <code>gW</code></td><td>画面内の単語へバッジジャンプ / 連続マルチカーソル配置</td></tr>
           <tr><td><code>Space + /</code> / <code>:grep</code></td><td>プレビュー &amp; Glob フィルタ付き全体検索ピッカー</td></tr>
-          <tr><td><code>Space + U</code> / <code>:earlier 5m</code></td><td>Undo タイムライン（差分表示）/ 時間指定アンドゥ</td></tr>
+          <tr><td><code>Space + U</code> / <code>:earlier 5m</code></td><td>Undo タイムライン（差分表示）/ 時間指定 Undo</td></tr>
           <tr><td><code>Space + m S</code> / <code>J</code></td><td>PSI ベースの引数・ブロック Split / Join</td></tr>
           <tr><td><code>Ctrl+r &lt;reg&gt;</code></td><td>プロンプト / <code>:</code> パレットにレジスタ内容を挿入</td></tr>
           <tr><td><code>:toggle-helix</code></td><td>Helix モード全体のオン / オフ切り替え</td></tr>
@@ -108,7 +108,7 @@
         <details class="faq-item">
           <summary>キー操作が競合する、または Helix 通りに動きません。</summary>
           <div class="faq-answer">
-            <p><strong>IdeaVim</strong> が無効またはアンインストールされていることを確認してください。同じエディタのキー入力を扱うため併用できません。</p>
+            <p><strong>IdeaVim</strong> が無効またはアンインストールされていることを確認してください。どちらも同じキー入力を扱うため併用できません。</p>
             <p>コマンドパレットの <code>:toggle-helix</code> または <code>Helix: Toggle Helix Mode</code> アクションでいつでも一時的にオフ / オンを切り替えられます。</p>
           </div>
         </details>

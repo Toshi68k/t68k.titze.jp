@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>サポート &amp; FAQ — T68k</title>
-  <meta name="description" content="サポート: T68k IntelliJ Helix、T68k Fish Helix">
+  <title>サポート &amp; FAQ — T68k &amp; WatchBench</title>
+  <meta name="description" content="サポート: T68k IntelliJ Helix、T68k WatchBench、T68k Fish Helix">
   <link rel="alternate" hreflang="en" href="https://t68k.titze.jp/support/">
   <link rel="alternate" hreflang="de" href="https://t68k.titze.jp/de/support/">
   <link rel="alternate" hreflang="ja" href="https://t68k.titze.jp/ja/support/">
@@ -38,7 +38,7 @@
       <div class="container">
         <span class="eyebrow">ヘルプセンター · FAQ & トラブルシューティング</span>
         <h1>サポート</h1>
-        <p class="doc-meta">各 T68k ツールのお問い合わせ窓口とトラブルシューティングガイド。</p>
+        <p class="doc-meta">各 T68k ツールのお問い合わせ先とトラブルシューティング。</p>
       </div>
     </section>
 
@@ -56,18 +56,96 @@
           <div class="val"><a href="https://github.com/Toshi68k/t68k-intellij-helix/issues" target="_blank" rel="noopener">GitHub Issues &rarr;</a></div>
         </div>
         <div class="contact-card">
+          <div class="label">WatchBench Issues</div>
+          <div class="val"><a href="https://github.com/Toshi68k/t68k-watchbench-support/issues" target="_blank" rel="noopener">GitHub Issues &rarr;</a></div>
+        </div>
+        <div class="contact-card">
           <div class="label">Fish Helix Issues</div>
           <div class="val"><a href="https://github.com/Toshi68k/t68k-fish-helix/issues" target="_blank" rel="noopener">GitHub Issues &rarr;</a></div>
         </div>
       </div>
 
+      <h2 id="watchbench">T68k WatchBench — よくある質問・トラブルシューティング</h2>
+
+      <h3>カメラ &amp; 文字盤の光学アライメント</h3>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>文字盤の近くでピントが合いません。</summary>
+          <div class="faq-answer">
+            <p>iPhone Pro モデルでは、WatchBench のカメラ画面で<strong>マクロ</strong>レンズを選択し、照準が緑色に変わる位置まで少し近づけてください。</p>
+            <p>風防の反射を抑えるため、照明の真下を避け、均一な間接光の下で撮影するとフォーカスが安定します。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>自動補正で 12 時位置の向きがずれてしまいます。</summary>
+          <div class="faq-answer">
+            <p><strong>&minus;90&deg; / +90&deg;</strong> ボタンまたは <strong>12時を検出</strong> ボタンで向きを整え、スライダーや長押し対応の <code>&minus;</code> / <code>+</code> ボタンで微調整してください。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>クロノグラフやスモールセコンド腕時計の計測方法は？</summary>
+          <div class="faq-answer">
+            <p>時計プロファイルで秒針レイアウトを <strong>6 / 9 / 3時スモールセコンド</strong>（または<strong>カスタム</strong>）に設定してください。確認画面の拡大ルーペで軸位置を調整したり、針先を直接ドラッグして修正できます。</p>
+          </div>
+        </details>
+      </div>
+      <h3>音響ティック解析（タイムグラファー）</h3>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>時計のティック音をうまく拾えません。</summary>
+          <div class="faq-answer">
+            <p>静かな場所で、リューズまたは裏蓋を iPhone 下部のマイクに直接当ててください（厚いケースは外すと改善する場合があります）。わずかな環境音や机の振動でも S/N 比が下がります。</p>
+            <p>特殊なムーブメントの場合は、<em>自動</em> ではなく正確な<strong>振動数（vph）</strong>や<strong>キャリバープリセット</strong>を選択してください。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>振り角（Amplitude）が「—」（表示なし）になるのはなぜですか？</summary>
+          <div class="faq-answer">
+            <p>振り角の算出には、各ティック波形内の副ピークを鮮明に検出できることと、正しいリフトアングルの設定が必要です。ノイズが多い場合、不正確な値が表示されないよう、あえて非表示にしています。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>音声は録音・アップロードされますか？</summary>
+          <div class="faq-answer">
+            <p>いいえ。日差・片振り・ビートトレースの算出のためメモリ上でのみ処理し、保存や送信は一切行いません。詳細は<a href="../../ja/privacy/#watchbench">プライバシーポリシー</a>をご覧ください。</p>
+          </div>
+        </details>
+      </div>
+      <h3>磁気チェック・iCloud・バックアップ</h3>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>時計を近づける前から磁気メーターが振れます。</summary>
+          <div class="faq-answer">
+            <p>ノート PC、スピーカー、MagSafe アクセサリ、スチール製デスク、電源アダプタから離れた場所で<strong>校正</strong>を実行してください。WatchBench は周囲の基準磁場からの相対変化（<code>&Delta;B</code>）を計測します。</p>
+            <p>※ クォーツ時計は内蔵ステップモーターの磁石により、正常でも小さな変化を示すことがあります。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>iCloud 同期をオンにしてもすぐ反映されません。</summary>
+          <div class="faq-answer">
+            <p>iCloud 同期は初期設定でオフになっており、<strong>次回のアプリ起動時</strong>から有効になります。両方の端末で WatchBench を完全に終了して再起動し、同じ Apple Account で iCloud Drive が有効になっているか確認してください。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>コレクションのバックアップや移行方法は？</summary>
+          <div class="faq-answer">
+            <p><em>設定 &rarr; エクスポート</em> から <strong>CSV</strong> を書き出せるほか、<em>設定 &rarr; コレクションのバックアップ</em> から全データを含む <strong>JSON v2 バックアップ</strong>（時計・精度規格・計測記録・整備履歴・任意の画像同梱）を作成できます。<em>コレクションバックアップを読み込む（JSON）…</em> からいつでも復元・マージでき、既存の画像は上書きされません。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>表示言語を変更するには？</summary>
+          <div class="faq-answer">
+            <p>English / Deutsch / 日本語 に対応しており、アプリ内の<em>設定</em>からすぐに切り替えられます。カメラやマイクの権限アラートは iOS の <em>設定 &rarr; アプリ &rarr; WatchBench &rarr; 言語</em> に従います。</p>
+          </div>
+        </details>
+      </div>
 
       <h2 id="intellij-helix">T68k IntelliJ Helix — トラブルシューティング</h2>
       <div class="faq-list">
         <details class="faq-item">
           <summary>キー操作が競合する、または Helix 通りに動きません。</summary>
           <div class="faq-answer">
-            <p><strong>IdeaVim</strong> が無効またはアンインストールされていることを確認してください。同じエディタのキー入力を扱うため併用できません。</p>
+            <p><strong>IdeaVim</strong> が無効またはアンインストールされていることを確認してください。どちらも同じキー入力を扱うため併用できません。</p>
             <p>コマンドパレットの <code>:toggle-helix</code> または <code>Helix: Toggle Helix Mode</code> アクションでいつでも一時的にオフ / オンを切り替えられます。</p>
           </div>
         </details>
@@ -78,7 +156,7 @@
           <summary>キーバインドが読み込まれない、または期待通りに動きません。</summary>
           <div class="faq-answer">
             <p><strong>Fish Shell 4.5+</strong> が必要です（Rust コアと <code>get-key</code> のモーダルワイルドカードを使用します）。</p>
-            <p><strong>Tide</strong>、<strong>Starship</strong>、<strong>Hydro</strong> などのマルチラインプロンプトは自動検出されます。Tide では <code>vi_mode</code> アイテムとそのまま連携できます。</p>
+            <p><strong>Tide</strong>、<strong>Starship</strong>、<strong>Hydro</strong> などのマルチラインプロンプトは自動検出されます。Tide では <code>vi_mode</code> 表示とそのまま連携できます。</p>
           </div>
         </details>
       </div>

@@ -74,11 +74,11 @@
       <h2>主な機能</h2>
       <ul class="tool-features project-features">
         <li>selection-first の <code>noun &rarr; verb</code> モーション（<code>wd</code> / <code>wc</code> / <code>wy</code>）&amp; カウント指定（<code>3w</code> / <code>2x</code>）</li>
-        <li>Vim 互換の妥協なし: <code>x</code> で行選択、<code>%</code> で全選択、<code>u</code>/<code>U</code> で Undo/Redo、<code>;</code> で選択解除</li>
+        <li>Vim 互換の妥協なし: <code>x</code> で行選択、<code>%</code> で全選択、<code>u</code>/<code>U</code> で Undo/Redo、<code>;</code> で選択縮小</li>
         <li>Helix レジスタ対応（<code>"a</code>–<code>"z</code>、<code>"0</code>–<code>"9</code>、<code>"+</code>/<code>"*</code> クリップボード、<code>"_</code>、<code>"/</code>、<code>":</code>、<code>"%</code>）</li>
         <li>Surround &amp; シェル対応テキストオブジェクト（<code>ms</code>/<code>mr</code>/<code>md</code>、<code>mi</code>/<code>ma</code> の <code>a</code> 引数・<code>m</code> 括弧・<code>p</code>・<code>g</code>）</li>
         <li>ジャンプ移動（<code>f</code>/<code>t</code>/<code>F</code>/<code>T</code>、<code>f&lt;Enter&gt;</code>/<code>F&lt;Enter&gt;</code>）と <code>Alt+.</code> / <code>Alt+,</code> 逆リピート</li>
-        <li><code>=</code>（<code>fish_indent</code> 整形）、インデント（<code>&gt;</code>/<code>&lt;</code>）、大文字小文字（<code>~</code>）、<code>Ctrl-a</code>/<code>Ctrl-x</code> 数値増減</li>
+        <li><code>=</code>（<code>fish_indent</code> 整形）、インデント（<code>&gt;</code>/<code>&lt;</code>）、大文字・小文字変換（<code>~</code>）、<code>Ctrl-a</code>/<code>Ctrl-x</code> 数値増減</li>
         <li>カーソル形状の切り替え（<code>NOR</code> ブロック / <code>INS</code> バー / <code>SEL</code> 下線）&amp; UTF-8 対応 <code>r&lt;char&gt;</code></li>
         <li>マルチラインプロンプト自動検出（<strong>Tide</strong> <code>vi_mode</code> / <strong>Starship</strong> / <strong>Hydro</strong>）</li>
       </ul>
@@ -112,7 +112,7 @@
           <summary>キーバインドが読み込まれない、または期待通りに動きません。</summary>
           <div class="faq-answer">
             <p><strong>Fish Shell 4.5+</strong> が必要です（Rust コアと <code>get-key</code> のモーダルワイルドカードを使用します）。</p>
-            <p><strong>Tide</strong>、<strong>Starship</strong>、<strong>Hydro</strong> などのマルチラインプロンプトは自動検出されます。Tide では <code>vi_mode</code> アイテムとそのまま連携できます。</p>
+            <p><strong>Tide</strong>、<strong>Starship</strong>、<strong>Hydro</strong> などのマルチラインプロンプトは自動検出されます。Tide では <code>vi_mode</code> 表示とそのまま連携できます。</p>
           </div>
         </details>
       </div>

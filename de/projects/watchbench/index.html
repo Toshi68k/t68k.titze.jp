@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>T68k WatchBench — T68k</title>
+  <meta name="description" content="Uhrensammlung &amp; Ganggenauigkeit für Analoguhren">
+  <link rel="alternate" hreflang="en" href="https://t68k.titze.jp/projects/watchbench/">
+  <link rel="alternate" hreflang="de" href="https://t68k.titze.jp/de/projects/watchbench/">
+  <link rel="alternate" hreflang="ja" href="https://t68k.titze.jp/ja/projects/watchbench/">
+  <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/projects/watchbench/">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../apple-touch-icon.png">
+  <link rel="stylesheet" href="../../../styles.css?v=82a6c877">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../de/">
+        <span class="brand-mark">T68k</span>
+        <span class="brand-path">~/de/projects/watchbench</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../../../de/#tools">tools</a>
+        <a href="../../../de/#about">über</a>
+        <a href="../../../de/support/">support</a>
+        <a href="../../../de/privacy/">datenschutz</a>
+      </nav>
+      <div class="header-controls">
+        <span class="lang-switch" aria-label="Language"><a href="../../../projects/watchbench/" hreflang="en">en</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../../de/projects/watchbench/" hreflang="de" aria-current="true">de</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../../ja/projects/watchbench/" hreflang="ja">ja</a></span>
+        <button class="theme-btn" id="theme-toggle" type="button" data-light="hell" data-dark="dunkel" aria-label="Toggle color theme">dunkel</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-header">
+      <div class="container">
+        <a class="back-link" href="../../../de/#tools">&larr; Alle Tools</a>
+        <div class="project-hero">
+          <div class="tool-icon tool-icon-lg" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v2M12 18.5v2M3.5 12h2M18.5 12h2"/><path d="M12 12V7.5M12 12l3.5 2"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>
+          </div>
+          <div class="project-hero-text">
+            <h1>T68k WatchBench</h1>
+            <p class="tool-tagline">Uhrensammlung & Ganggenauigkeit für Analoguhren</p>
+            <div class="tool-badges">
+              <span class="pill pill-accent">iOS</span>
+              <span class="pill pill-green">Kostenlos</span>
+              <span class="pill pill-amber">App Store</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container doc-body project-body">
+      <div class="project-overview">
+        <p class="project-lead"><strong>T68k WatchBench</strong> (Home-Screen-Name: <em>WatchBench</em>) ist eine native iOS-App, mit der du die Ganggenauigkeit mechanischer, Quarz- und Spring-Drive-Uhren im Blick behältst — komplett local-first, ohne Backend-Server oder Telemetrie.</p>
+        <p>Fotografiere ein Zifferblatt mit der Makro-Kamera und Live-Rahmenführung (oder importiere aus Fotos inklusive EXIF-Zeitstempeln mit Sekundenbruchteilen), richte es automatisch aus und prüfe die erkannten Zeiger — auch bei Chronographen mit kleiner Sekunde. Alternativ misst die akustische Zeitwaage direkt über das iPhone-Mikrofon, inklusive geführter 6-Lagen-Sessions (<code>DU</code>–<code>CR</code>) und Live-Aktivitäten.</p>
+        <p>Dazu kommen 23 Offline-Kaliber-Presets, Genauigkeitsnormen mit Zielkorridor, Service-Historie, ein Magnetometer-Check (<code>&Delta;B</code>), manuelle Zeitwaagen-Einträge, eine Referenzuhr mit Hack-Sync-Hinweis, Home- und Sperrbildschirm-Widgets, teilbare 3&times;-PNG-Genauigkeitskarten, CSV-/JSON-v2-Backups (optional mit Bildern) und auf Wunsch privater iCloud-Sync.</p>
+      </div>
+      <div class="instrument-strip project-cmd" aria-label="Illustrative timegrapher readout">
+        <div class="instrument-metrics">
+          <span>RATE <strong>+2.4 s/d</strong></span>
+          <span>BEAT <strong>0.1 ms</strong></span>
+          <span>VPH <strong>28,800</strong></span>
+          <span>POS <strong>DU–CR</strong></span>
+        </div>
+        <svg class="beat-svg" viewBox="0 0 220 36" fill="none" aria-hidden="true">
+          <line x1="0" y1="18" x2="220" y2="18" stroke="currentColor" stroke-opacity="0.2" stroke-dasharray="3 3"/>
+          <polyline points="4,26 30,24 56,22 82,20 108,18 134,15 160,13 186,11 216,9" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round"/>
+          <polyline points="4,29 30,27 56,25 82,23 108,21 134,18 160,16 186,14 216,12" stroke="var(--amber)" stroke-width="1.5" stroke-dasharray="2 3" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <div class="tool-links project-links">
+        <a class="link-btn" href="../../../de/support/#watchbench">Support &amp; FAQ</a>
+        <a href="../../../de/privacy/#watchbench">Datenschutz</a>
+        <a href="https://github.com/Toshi68k/t68k-watchbench-support/issues" target="_blank" rel="noopener">Issues</a>
+        <a href="https://apps.apple.com/app/id6851725439" target="_blank" rel="noopener">App Store</a>
+      </div>
+
+      <h2>Highlights</h2>
+      <ul class="tool-features project-features">
+        <li>Automatische Zifferblattausrichtung mit Live-Rahmenführung, <code>&plusmn;45&deg;</code>-Feinrotation &amp; <strong>12-Uhr-Erkennung</strong></li>
+        <li>Automatische Zeigererkennung inkl. Lupe für kleine Sekunde &amp; Erkennung ruhender Chronozeiger</li>
+        <li>Lokale akustische Zeitwaage: Gang (<code>s/d</code>), Abfallfehler (<code>ms</code>), VPH, Amplitude &amp; Impulskurve</li>
+        <li>Geführte 6-Lagen-Sessions (<code>DU</code>–<code>CR</code>) mit Live-Aktivitäten &amp; Dynamic Island</li>
+        <li>Manuelle Zeitwaagen-Einträge (<code>Einzel</code> / <code>6 Lagen</code>) &amp; Referenzuhr mit Hack-Sync-Hinweis</li>
+        <li>Magnetfeldprüfung (<code>&Delta;B</code>) mit Umgebungs-Kalibrierung &amp; Spitzenwert</li>
+        <li>23 Offline-Kaliber-Presets, Normen &amp; Zielkorridore (Superlative, METAS, COSC, Benutzerdefiniert)</li>
+        <li>Abweichungs- (<code>s</code>) &amp; Gang-Diagramme (<code>s/d</code>) mit Trendlinie, Service-Markierungen &amp; Ablage-Empfehlung</li>
+        <li>Home-/Sperrbildschirm-Widgets, 3&times;-PNG-Karten (mit Foto-Option), CSV-/JSON-v2-Backup &amp; optionaler iCloud-Sync</li>
+      </ul>
+
+      <h2>Kurzreferenz</h2>
+      <table class="summary-table">
+        <thead>
+          <tr><th>Eigenschaft</th><th>Details</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Plattform</td><td>iOS (inkl. Home- &amp; Sperrbildschirm-Widgets)</td></tr>
+          <tr><td>Sensoren (iOS)</td><td>Makro-Kamera, Mikrofon-Zeitwaage &amp; Magnetometer</td></tr>
+          <tr><td>Kaliber-Presets</td><td>23 Offline-Kaliberfamilien mit Alias-Suche</td></tr>
+          <tr><td>Speicher &amp; Sync</td><td>Lokal auf dem Gerät (Standard) + optionaler privater iCloud-Sync</td></tr>
+          <tr><td>Exporte</td><td>CSV, JSON-v2-Backup / Wiederherstellung (optional mit Bildern) &amp; 3&times;-PNG-Karten</td></tr>
+          <tr><td>Sprachen</td><td>Englisch, Deutsch &amp; Japanisch (direkt in der App umschaltbar)</td></tr>
+          <tr><td>Telemetrie</td><td>Keine — Audio &amp; Magnetometer bleiben nur im Arbeitsspeicher</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Screenshots</h2>
+      <div class="screenshots-grid">
+        <figure class="screenshot-card">
+          <a href="../../../screenshots/watchbench/trio-de.webp" target="_blank" rel="noopener">
+            <img src="../../../screenshots/watchbench/trio-de.webp" alt="T68k WatchBench auf dem iPhone: Zeigerprüfung, Uhrenliste und akustische Gangprüfung." width="1600" height="1067" loading="lazy">
+          </a>
+          <figcaption>Optische Zeigerprüfung, Uhrenliste und akustische Gangprüfung.</figcaption>
+        </figure>
+      </div>
+
+      <h2>Hilfe &amp; FAQ</h2>
+      <h3>Kamera &amp; optische Zifferblattausrichtung</h3>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Die Kamera stellt das Zifferblatt aus der Nähe nicht scharf.</summary>
+          <div class="faq-answer">
+            <p>Wechsle auf iPhone-Pro-Modellen innerhalb der WatchBench-Kamera auf <strong>Makro</strong> und halte die Uhr etwas näher heran, bis das Fadenkreuz grün wird.</p>
+            <p>Gleichmäßiges, indirektes Licht reduziert Spiegelungen auf dem Glas und beschleunigt den Autofokus.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Die automatische Ausrichtung hat die 12-Uhr-Position falsch erkannt.</summary>
+          <div class="faq-answer">
+            <p>Nutze die Tasten <strong>&minus;90&deg; / +90&deg;</strong> oder <strong>12 finden</strong>, um das Zifferblatt aufrecht zu drehen, und justiere anschließend fein mit dem Regler oder den <code>&minus;</code> / <code>+</code>-Tasten.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Wie messe ich einen Chronographen oder eine Uhr mit kleiner Sekunde?</summary>
+          <div class="faq-answer">
+            <p>Wähle im Uhrenprofil als Sekundenzeiger-Layout <strong>Kleine Sekunde bei 6 / 9 / 3 Uhr</strong> (oder <strong>Benutzerdefiniert</strong>). In der Überprüfung kannst du den Zeigerdrehpunkt in der Lupe verschieben oder die Zeigerspitze direkt ziehen.</p>
+          </div>
+        </details>
+      </div>
+      <h3>Akustische Tick-Analyse (Zeitwaage)</h3>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>WatchBench erkennt das Ticken meiner Uhr nicht zuverlässig.</summary>
+          <div class="faq-answer">
+            <p>Wechsle in einen ruhigen Raum und lege Krone oder Gehäuseboden direkt an das untere iPhone-Mikrofon (eine dicke Hülle ggf. abnehmen). Schon leise Hintergrundgeräusche oder Tischvibrationen senken das Signal-Rausch-Verhältnis.</p>
+            <p>Wähle bei ungewöhnlichen Kalibern die exakte <strong>Halbschwingungszahl (vph)</strong> oder ein passendes <strong>Kaliber-Preset</strong> statt <em>Auto</em>.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Warum zeigt die Amplitude manchmal "—" (nicht verfügbar) an?</summary>
+          <div class="faq-answer">
+            <p>Für die Amplitude müssen die feinen Nebenpeaks innerhalb des Tick-Impulses sauber erkennbar sein und der korrekte Hebewinkel gesetzt sein. Bei zu viel Rauschen blendet WatchBench den Wert bewusst aus, statt ungenaue Werte zu schätzen.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Nimmt die akustische Analyse Audio auf oder lädt etwas hoch?</summary>
+          <div class="faq-answer">
+            <p>Nein. Das Audiosignal wird ausschließlich im Arbeitsspeicher deines Geräts verarbeitet, um Gang, Abfallfehler und Gangbild zu berechnen. Mehr dazu in der <a href="../../../de/privacy/#watchbench">Datenschutzerklärung</a>.</p>
+          </div>
+        </details>
+      </div>
+      <h3>Magnetismus-Check, iCloud &amp; Backups</h3>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Die Magnetismus-Anzeige schwankt schon ohne Uhr.</summary>
+          <div class="faq-answer">
+            <p>Halte Abstand zu Laptops, Lautsprechern, MagSafe-Zubehör, Metalltischen und Netzteilen und tippe auf <strong>Kalibrieren</strong>. WatchBench misst die relative Abweichung (<code>&Delta;B</code>) vom Umgebungsfeld.</p>
+            <p>Hinweis: Quarzuhren besitzen einen kleinen Schrittmotor-Magneten, der ganz normal geringe Ausschläge verursachen kann.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Ich habe iCloud-Sync aktiviert — warum erscheinen meine Uhren nicht sofort?</summary>
+          <div class="faq-answer">
+            <p>iCloud-Sync ist standardmäßig aus und greift erst beim <strong>nächsten App-Start</strong>. Beende WatchBench auf beiden Geräten vollständig, öffne es erneut und prüfe, ob iCloud Drive mit demselben Apple Account aktiv ist.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Wie sichere oder übertrage ich meine Sammlung?</summary>
+          <div class="faq-answer">
+            <p>Exportiere <strong>CSV</strong>-Dateien unter <em>Einstellungen &rarr; Export</em> oder erstelle ein vollständiges <strong>JSON-v2-Backup</strong> (Uhren, Toleranzen, Messungen, Service-Historie und optional eingebettete Bilder) unter <em>Einstellungen &rarr; Sammlungs-Backup</em>. Über <em>Sammlungs-Backup importieren (JSON)&hellip;</em> lassen sich Backups jederzeit wiederherstellen oder zusammenführen — vorhandene Bilder werden dabei nicht überschrieben.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Wie ändere ich die Sprache der App?</summary>
+          <div class="faq-answer">
+            <p>WatchBench unterstützt Englisch, Deutsch und 日本語. Die Sprache lässt sich direkt in den <em>Einstellungen</em> umschalten. Systemhinweise (Kamera/Mikrofon) folgen der iOS-Spracheinstellung unter <em>Einstellungen &rarr; Apps &rarr; WatchBench &rarr; Sprache</em>.</p>
+          </div>
+        </details>
+      </div>
+      <p class="project-meta-links">
+        <a href="../../../de/support/#watchbench">Alle Hilfethemen &amp; FAQ &rarr;</a>
+        <span class="lang-sep" aria-hidden="true">&middot;</span>
+        <a href="../../../de/privacy/">Datenschutz</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Thorsten Titze (Toshi68k)</span>
+      <div class="footer-links">
+        <a href="../../../de/">start</a>
+        <a href="../../../de/support/">support</a>
+        <a href="../../../de/privacy/">datenschutz</a>
+        <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="status-bar" aria-hidden="true">
+    <div class="status-left">
+      <span class="mode-pill">NOR</span>
+      <span>t68k/de/projects/watchbench/index.html</span>
+    </div>
+    <div class="status-right">
+      <span class="status-hide-sm">0% Telemetrie</span>
+      <span>Japan</span>
+    </div>
+  </div>
+
+  <script src="../../../script.js?v=4aefd55a"></script>
+</body>
+</html>

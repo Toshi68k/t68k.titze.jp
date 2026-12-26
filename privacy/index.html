@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — T68k</title>
-  <meta name="description" content="Privacy Policy: T68k IntelliJ Helix, T68k Fish Helix">
+  <title>Privacy Policy — T68k &amp; WatchBench</title>
+  <meta name="description" content="Privacy Policy: T68k IntelliJ Helix, T68k WatchBench, T68k Fish Helix">
   <link rel="alternate" hreflang="en" href="https://t68k.titze.jp/privacy/">
   <link rel="alternate" hreflang="de" href="https://t68k.titze.jp/de/privacy/">
   <link rel="alternate" hreflang="ja" href="https://t68k.titze.jp/ja/privacy/">
@@ -38,7 +38,7 @@
       <div class="container">
         <span class="eyebrow">Legal · App Store Privacy Policy</span>
         <h1>Privacy Policy</h1>
-        <p class="doc-meta">Effective date: December 22, 2026 &middot; Contact: <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span></p>
+        <p class="doc-meta">Effective date: December 26, 2026 &middot; Contact: <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span></p>
       </div>
     </section>
 
@@ -47,7 +47,31 @@
         <strong>Summary:</strong> T68k apps and this website do not collect analytics, do not display ads, do not use third-party tracking SDKs, and do not sell or share your personal data.
       </div>
 
+      <h2 id="watchbench">T68k WatchBench</h2>
+      <p><strong>T68k WatchBench</strong> (Home Screen name: <em>WatchBench</em>) is designed as a <strong>local-first</strong> application. The developer does not operate a backend server that receives, stores, or analyzes your watch collection, photos, audio, or measurements.</p>
 
+      <table class="summary-table">
+        <thead>
+          <tr><th>Capability / Data</th><th>Purpose</th><th>Leaves Your Device?</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Watch profiles, readings &amp; service logs</strong></td><td>Stored locally via Apple SwiftData to track accuracy and history.</td><td>Only if you turn on optional iCloud Sync (your private iCloud account).</td></tr>
+          <tr><td><strong>Camera &amp; Photo Library</strong></td><td>Capturing or importing watch dial photos for on-device hand detection and saving thumbnails.</td><td>Only if you turn on optional iCloud Sync or manually export/share a card.</td></tr>
+          <tr><td><strong>Microphone</strong></td><td>Real-time on-device acoustic tick/tock DSP analysis (supports background audio during active sessions).</td><td><strong>No.</strong> Audio is analyzed in memory and never recorded, saved, or transmitted.</td></tr>
+          <tr><td><strong>Motion / Magnetometer</strong></td><td>On-device magnetic field screening (<code>&Delta;B</code>) to check for watch magnetization.</td><td><strong>No.</strong> Readings stay in memory on your device.</td></tr>
+          <tr><td><strong>Optional SNTP Time Check</strong></td><td>When manually triggered in the Reference Clock, queries <code>time.apple.com</code> (UDP port 123) to measure clock offset.</td><td>Only the standard network time request to Apple. No personal or watch data is sent.</td></tr>
+          <tr><td><strong>Notifications</strong></td><td>Local measurement reminders scheduled on your device.</td><td><strong>No.</strong> No developer push notification servers are used.</td></tr>
+          <tr><td><strong>Live Activities &amp; Dynamic Island</strong></td><td>Displays elapsed time, live rate, beat error, and 6-position progress locally during active acoustic sessions.</td><td><strong>No.</strong> No developer push notification servers are used.</td></tr>
+          <tr><td><strong>Home / Lock Screen Widgets</strong></td><td>Displays watch accuracy snapshots via a local App Group container shared only between WatchBench and its widget extension.</td><td><strong>No.</strong></td></tr>
+        </tbody>
+      </table>
+
+      <h3>Optional iCloud Sync</h3>
+      <p>iCloud Sync is <strong>turned off by default</strong>. If you choose to enable it in <em>Settings &rarr; iCloud Sync</em>, WatchBench syncs your watch profiles, measurements, service records, and saved dial snapshots exclusively through your personal private Apple CloudKit database (<code>iCloud.jp.titze.t68kwatchbench</code>). The developer has no access to your iCloud data. Apple's handling of iCloud data is governed by Apple's Privacy Policy.</p>
+      <h3>Exports &amp; Shareable Accuracy Cards</h3>
+      <p>When you export CSV logs, JSON v2 backups (which can optionally include embedded watch thumbnails and dial snapshots), or accuracy card PNG images, those files are generated locally on your device and shared only with the destination you choose via the system share sheet or file picker.</p>
+      <h3>Data Retention &amp; Deletion</h3>
+      <p>You are in full control of your data. You can delete individual watches or records inside the app, disable iCloud Sync in Settings, or uninstall WatchBench to delete all local app data. To remove synced data from iCloud, manage or delete WatchBench's storage in your Apple device's <em>iCloud Storage</em> settings.</p>
       <h2 id="other-tools">Other T68k Tools</h2>
       <p>None of these T68k tools (<strong>T68k IntelliJ Helix, T68k Fish Helix</strong>) include telemetry, analytics, or advertising SDKs.</p>
       <h2 id="website">This Website</h2>

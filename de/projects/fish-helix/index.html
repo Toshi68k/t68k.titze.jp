@@ -74,11 +74,11 @@
       <h2>Highlights</h2>
       <ul class="tool-features project-features">
         <li>Selection-first-Bewegungen (<code>wd</code>, <code>wc</code>, <code>wy</code>) &amp; Zähler-Präfixe (<code>3w</code>, <code>2x</code>)</li>
-        <li>Ohne Vim-Kompromisse: <code>x</code> wählt Zeilen, <code>%</code> den Puffer, <code>u</code>/<code>U</code> Undo/Redo, <code>;</code> klappt ein</li>
+        <li>Ohne Vim-Kompromisse: <code>x</code> wählt Zeilen, <code>%</code> den Puffer, <code>u</code>/<code>U</code> Undo/Redo, <code>;</code> reduziert die Auswahl</li>
         <li>Volle Helix-Register (<code>"a</code>–<code>"z</code>, <code>"0</code>–<code>"9</code>, <code>"+</code>/<code>"*</code> Zwischenablage, <code>"_</code>, <code>"/</code>, <code>":</code>, <code>"%</code>)</li>
         <li>Surround &amp; Shell-Textobjekte (<code>ms</code>, <code>mr</code>, <code>md</code>, <code>mi</code>/<code>ma</code> inkl. <code>a</code> Argument, <code>m</code> Paar, <code>p</code>, <code>g</code>)</li>
         <li>Sprungbewegungen (<code>f</code>/<code>t</code>/<code>F</code>/<code>T</code>, <code>f&lt;Enter&gt;</code>/<code>F&lt;Enter&gt;</code>) mit <code>Alt+.</code> &amp; <code>Alt+,</code> rückwärts</li>
-        <li>Formatierung (<code>=</code> via <code>fish_indent</code>), Einrückung (<code>&gt;</code>/<code>&lt;</code>), Groß/Klein (<code>~</code>) &amp; <code>Ctrl-a</code>/<code>Ctrl-x</code></li>
+        <li>Formatierung (<code>=</code> via <code>fish_indent</code>), Einrückung (<code>&gt;</code>/<code>&lt;</code>), Groß-/Kleinschreibung (<code>~</code>) &amp; <code>Ctrl-a</code>/<code>Ctrl-x</code></li>
         <li>Wechselnde Cursorform (<code>NOR</code> Block, <code>INS</code> Strich, <code>SEL</code> Unterstrich) &amp; UTF-8 <code>r&lt;char&gt;</code></li>
         <li>Automatische Erkennung mehrzeiliger Prompts (<strong>Tide</strong> <code>vi_mode</code>, <strong>Starship</strong>, <strong>Hydro</strong>)</li>
       </ul>
@@ -99,7 +99,7 @@
           <tr><td><code>w</code> / <code>b</code> / <code>e</code></td><td>Zum nächsten Wortanfang / vorigen Anfang / Wortende auswählen</td></tr>
           <tr><td><code>x</code> / <code>X</code> / <code>%</code></td><td>Zeile wählen / auf Zeilengrenzen erweitern / Puffer wählen</td></tr>
           <tr><td><code>ms&lt;c&gt;</code> / <code>mr&lt;o&gt;&lt;n&gt;</code> / <code>md&lt;c&gt;</code></td><td>Begrenzer hinzufügen / ersetzen / löschen</td></tr>
-          <tr><td><code>mi&lt;a&gt;</code> / <code>ma&lt;a&gt;</code></td><td>Innerhalb oder samt Shell-Argument, Paar (<code>m</code>), Absatz (<code>p</code>) oder Puffer (<code>g</code>)</td></tr>
+          <tr><td><code>mi&lt;a&gt;</code> / <code>ma&lt;a&gt;</code></td><td>Innen / inkl. Begrenzer: Shell-Argument, Paar (<code>m</code>), Absatz (<code>p</code>) oder Puffer (<code>g</code>)</td></tr>
           <tr><td><code>"ay</code> / <code>"ap</code> / <code>"+y</code></td><td>Benannte Register &amp; Zwischenablage (<code>&lt;space&gt;"</code> zum Anzeigen)</td></tr>
           <tr><td><code>=</code> / <code>Ctrl-a</code> / <code>Ctrl-x</code></td><td>Mit <code>fish_indent</code> formatieren / Zahl erhöhen / verringern</td></tr>
           <tr><td><code>f&lt;c&gt;</code> / <code>Alt+.</code> / <code>Alt+,</code></td><td>Zu Zeichen springen / wiederholen / rückwärts wiederholen</td></tr>
@@ -112,7 +112,7 @@
           <summary>Die Tastenkombinationen werden nicht geladen oder verhalten sich unerwartet.</summary>
           <div class="faq-answer">
             <p>Stelle sicher, dass du <strong>Fish Shell 4.5+</strong> nutzt — das Plugin benötigt den Rust-Core von Fish und modale <code>get-key</code>-Wildcards.</p>
-            <p>Mehrzeilige Prompts wie <strong>Tide</strong>, <strong>Starship</strong> und <strong>Hydro</strong> werden automatisch erkannt; in Tide lässt sich direkt das <code>vi_mode</code>-Item einbinden.</p>
+            <p>Mehrzeilige Prompts wie <strong>Tide</strong>, <strong>Starship</strong> und <strong>Hydro</strong> werden automatisch erkannt; in Tide lässt sich direkt das <code>vi_mode</code>-Segment einbinden.</p>
           </div>
         </details>
       </div>
