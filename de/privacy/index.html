@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Datenschutzerklärung — T68k &amp; WatchBench</title>
-  <meta name="description" content="Datenschutzerklärung: T68k IntelliJ Helix, T68k WatchBench, T68k Fish Helix">
+  <title>Datenschutzerklärung — T68k</title>
+  <meta name="description" content="Datenschutzerklärung für T68k-Software und titze.jp mit Links zu den jeweiligen Projekt-Erklärungen.">
   <link rel="alternate" hreflang="en" href="https://t68k.titze.jp/privacy/">
   <link rel="alternate" hreflang="de" href="https://t68k.titze.jp/de/privacy/">
   <link rel="alternate" hreflang="ja" href="https://t68k.titze.jp/ja/privacy/">
   <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/privacy/">
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
-  <link rel="stylesheet" href="../../styles.css?v=a6633f75">
+  <link rel="stylesheet" href="../../styles.css?v=8abd97ff">
 </head>
 <body>
   <header class="site-header">
@@ -47,33 +47,27 @@
         <strong>Kurzfassung:</strong> T68k-Apps und diese Website erheben keine Analysedaten, zeigen keine Werbung, nutzen keine Tracking-SDKs von Drittanbietern und verkaufen oder teilen keine personenbezogenen Daten.
       </div>
 
-      <h2 id="watchbench">T68k WatchBench</h2>
-      <p><strong>T68k WatchBench</strong> (Home-Screen-Name: <em>WatchBench</em>) ist als <strong>Local-first</strong>-App konzipiert. Der Entwickler betreibt keinen Backend-Server, der deine Uhrensammlung, Fotos, Audioaufnahmen oder Messwerte empfängt, speichert oder auswertet.</p>
+      <h2>Datenschutzerklärungen nach Projekt</h2>
+      <p>Jedes T68k-Projekt hat eine eigene Datenschutzerklärung:</p>
+      <div class="contact-grid">
+        <div class="contact-card" id="intellij-helix">
+          <div class="label">T68k IntelliJ Helix</div>
+          <div class="val"><a href="../../de/projects/intellij-helix/privacy/">Datenschutzerklärung &rarr;</a></div>
+          <p class="dir-card-note">Selection-first Helix-Modus & Extras für IntelliJ IDEA</p>
+        </div>
+        <div class="contact-card" id="watchbench">
+          <div class="label">T68k WatchBench</div>
+          <div class="val"><a href="../../de/projects/watchbench/privacy/">Datenschutzerklärung &rarr;</a></div>
+          <p class="dir-card-note">Uhrensammlung & Ganggenauigkeit für Analoguhren</p>
+        </div>
+        <div class="contact-card" id="fish-helix">
+          <div class="label">T68k Fish Helix</div>
+          <div class="val"><a href="../../de/projects/fish-helix/privacy/">Datenschutzerklärung &rarr;</a></div>
+          <p class="dir-card-note">Selection-first Helix-Editing für die Fish Shell</p>
+        </div>
+      </div>
 
-      <table class="summary-table">
-        <thead>
-          <tr><th>Funktion / Daten</th><th>Zweck</th><th>Verlässt dein Gerät?</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><strong>Uhrenprofile, Messwerte &amp; Service-Logs</strong></td><td>Lokale Speicherung mit Apple SwiftData zur Verfolgung von Ganggenauigkeit und Historie.</td><td>Nur, wenn du die optionale iCloud-Synchronisierung aktivierst (dein privates iCloud-Konto).</td></tr>
-          <tr><td><strong>Kamera &amp; Fotomediathek</strong></td><td>Aufnahme oder Import von Zifferblattfotos zur lokalen Zeigererkennung und als Vorschaubild.</td><td>Nur bei aktiver iCloud-Synchronisierung oder wenn du eine Karte manuell exportierst/teilst.</td></tr>
-          <tr><td><strong>Mikrofon</strong></td><td>Echtzeit-DSP-Analyse für die akustische Tick/Tock-Messung auf dem Gerät (inkl. Hintergrundaudio während aktiver Sessions).</td><td><strong>Nein.</strong> Audio wird nur im Arbeitsspeicher analysiert und weder aufgezeichnet noch gespeichert oder übertragen.</td></tr>
-          <tr><td><strong>Bewegung / Magnetometer</strong></td><td>Lokale Magnetfeldprüfung (<code>&Delta;B</code>) zur Erkennung möglicher Magnetisierung.</td><td><strong>Nein.</strong> Messwerte verbleiben im Arbeitsspeicher deines Geräts.</td></tr>
-          <tr><td><strong>Optionaler SNTP-Zeitabgleich</strong></td><td>Fragt nur nach manuellem Start in der Referenzuhr <code>time.apple.com</code> (UDP-Port 123) ab, um den Uhrzeitversatz zu messen.</td><td>Nur die reguläre Zeitanfrage an Apple. Es werden keine persönlichen oder Uhrendaten gesendet.</td></tr>
-          <tr><td><strong>Mitteilungen</strong></td><td>Lokale Erinnerungen für Messungen direkt auf deinem Gerät.</td><td><strong>Nein.</strong> Es werden keine Push-Server des Entwicklers verwendet.</td></tr>
-          <tr><td><strong>Live-Aktivitäten &amp; Dynamic Island</strong></td><td>Zeigt verstrichene Zeit, Live-Gang, Abfallfehler und 6-Lagen-Fortschritt während aktiver Sessions lokal an.</td><td><strong>Nein.</strong> Es werden keine Push-Server des Entwicklers verwendet.</td></tr>
-          <tr><td><strong>Home- / Sperrbildschirm-Widgets</strong></td><td>Zeigt aktuelle Gangwerte über einen lokalen App-Group-Container, der ausschließlich zwischen WatchBench und der Widget-Erweiterung geteilt wird.</td><td><strong>Nein.</strong></td></tr>
-        </tbody>
-      </table>
 
-      <h3>Optionale iCloud-Synchronisierung</h3>
-      <p>Die iCloud-Synchronisierung ist <strong>standardmäßig deaktiviert</strong>. Wenn du sie unter <em>Einstellungen &rarr; iCloud-Sync</em> aktivierst, synchronisiert WatchBench deine Uhrenprofile, Messungen, Service-Einträge und gespeicherten Zifferblattfotos ausschließlich über deine private Apple-CloudKit-Datenbank (<code>iCloud.jp.titze.t68kwatchbench</code>). Der Entwickler hat keinen Zugriff auf deine iCloud-Daten. Es gilt die Datenschutzrichtlinie von Apple.</p>
-      <h3>Exporte &amp; teilbare Genauigkeitskarten</h3>
-      <p>CSV-Protokolle, JSON-v2-Backups (optional inklusive eingebetteter Uhren-Vorschaubilder und Zifferblattfotos) und PNG-Genauigkeitskarten werden lokal auf deinem Gerät erzeugt und nur an das Ziel weitergegeben, das du im Teilen-Menü auswählst.</p>
-      <h3>Speicherung &amp; Löschung</h3>
-      <p>Du behältst jederzeit die volle Kontrolle. Du kannst einzelne Uhren oder Einträge in der App löschen, iCloud-Sync deaktivieren oder WatchBench deinstallieren, um alle lokalen Daten zu entfernen. Synchronisierte iCloud-Daten lassen sich in den <em>iCloud-Speicher</em>-Einstellungen deines Apple-Geräts verwalten oder löschen.</p>
-      <h2 id="other-tools">Weitere T68k-Tools</h2>
-      <p>Keines dieser T68k-Tools (<strong>T68k IntelliJ Helix, T68k Fish Helix</strong>) enthält Telemetrie-, Analyse- oder Werbe-SDKs.</p>
       <h2 id="website">Diese Website</h2>
       <p>Diese statische Website setzt keine Cookies, keine Analyse-Skripte, keine externen Webfonts und keine Werbe-Tracker ein. Wenn du den Hell-/Dunkel-Schalter nutzt, wird die Auswahl ausschließlich im lokalen Speicher deines Browsers abgelegt. Das Hosting erfolgt über GitHub Pages; GitHub kann dabei aus technischen Gründen und zur Sicherheit Standard-Serverlogs (z.&nbsp;B. IP-Adressen) gemäß der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a> erfassen.</p>
       <h2 id="children">Datenschutz für Kinder</h2>

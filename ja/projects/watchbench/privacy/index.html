@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライバシーポリシー — T68k WatchBench</title>
+  <meta name="description" content="プライバシーポリシー: T68k WatchBench">
+  <link rel="alternate" hreflang="en" href="https://t68k.titze.jp/projects/watchbench/privacy/">
+  <link rel="alternate" hreflang="de" href="https://t68k.titze.jp/de/projects/watchbench/privacy/">
+  <link rel="alternate" hreflang="ja" href="https://t68k.titze.jp/ja/projects/watchbench/privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/projects/watchbench/privacy/">
+  <link rel="icon" type="image/svg+xml" href="../../../../favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../../apple-touch-icon.png">
+  <link rel="stylesheet" href="../../../../styles.css?v=8abd97ff">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../../ja/">
+        <span class="brand-mark">T68k</span>
+        <span class="brand-path">~/ja/projects/watchbench/privacy</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../../../../ja/#tools">ツール</a>
+        <a href="../../../../ja/#about">プロフィール</a>
+        <a href="../../../../ja/support/">サポート</a>
+        <a href="../../../../ja/privacy/" aria-current="page">プライバシー</a>
+      </nav>
+      <div class="header-controls">
+        <span class="lang-switch" aria-label="Language"><a href="../../../../projects/watchbench/privacy/" hreflang="en">en</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../../../de/projects/watchbench/privacy/" hreflang="de">de</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../../../ja/projects/watchbench/privacy/" hreflang="ja" aria-current="true">ja</a></span>
+        <button class="theme-btn" id="theme-toggle" type="button" data-light="ライト" data-dark="ダーク" aria-label="Toggle color theme">ダーク</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-header">
+      <div class="container">
+        <a class="back-link" href="../../../../ja/projects/watchbench/">&larr; T68k WatchBench</a>
+        <span class="eyebrow">法的情報 · App Store プライバシーポリシー</span>
+        <h1>T68k WatchBench — プライバシーポリシー</h1>
+        <p class="doc-meta">発効日: 2026年12月26日 &middot; お問い合わせ: <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span></p>
+      </div>
+    </section>
+
+    <div class="container doc-body">
+      <div class="callout">
+        <strong>概要:</strong> <strong>T68k WatchBench</strong> にはテレメトリ、解析、広告 SDK は一切含まれておらず、個人データの収集や送信は行いません。
+      </div>
+
+
+      <p><strong>T68k WatchBench</strong>（ホーム画面名: <em>WatchBench</em>）は<strong>ローカルファースト</strong>設計です。開発者は、時計データ・写真・音声・計測結果を受信・保存するサーバーを運営していません。</p>
+
+      <table class="summary-table">
+        <thead>
+          <tr><th>機能 / データ</th><th>利用目的</th><th>端末外への送信</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>時計プロファイル・計測記録・整備履歴</strong></td><td>精度と履歴を管理するため、Apple SwiftData で端末内に保存します。</td><td>任意の iCloud 同期をオンにした場合のみ（ご自身のプライベート iCloud）。</td></tr>
+          <tr><td><strong>カメラ・写真ライブラリ</strong></td><td>端末内での針検出およびサムネイル保存のための文字盤撮影・読み込み。</td><td>iCloud 同期がオンの場合、またはご自身で精度カード等を共有した場合のみ。</td></tr>
+          <tr><td><strong>マイク</strong></td><td>端末内でのリアルタイム音響ティック / トック解析（計測中のバックグラウンド音声処理を含む）。</td><td><strong>いいえ。</strong> 音声はメモリ上でのみ解析し、録音・保存・送信は一切行いません。</td></tr>
+          <tr><td><strong>モーション / 磁気センサー</strong></td><td>端末内での帯磁チェック（<code>&Delta;B</code> 測定）。</td><td><strong>いいえ。</strong> 測定値はメモリ上でのみ処理します。</td></tr>
+          <tr><td><strong>任意の SNTP 時刻確認</strong></td><td>基準時計画面で手動実行した場合のみ、時刻差確認のため <code>time.apple.com</code> (UDP 123) に問い合わせます。</td><td>Apple への標準的な時刻問い合わせのみ。個人情報や時計データは送信されません。</td></tr>
+          <tr><td><strong>通知</strong></td><td>端末内でスケジュールされるローカル計測リマインダー。</td><td><strong>いいえ。</strong> 開発者のプッシュ通知サーバーは使用しません。</td></tr>
+          <tr><td><strong>ライブアクティビティ / Dynamic Island</strong></td><td>音響計測中の経過時間・日差・片振り・6姿勢の進捗を端末内に表示します。</td><td><strong>いいえ。</strong> 開発者のプッシュ通知サーバーは使用しません。</td></tr>
+          <tr><td><strong>ホーム / ロック画面ウィジェット</strong></td><td>WatchBench 本体とウィジェット間でのみ共有するローカル App Group コンテナを使い、精度データを表示します。</td><td><strong>いいえ。</strong></td></tr>
+        </tbody>
+      </table>
+
+      <h2>任意の iCloud 同期</h2>
+      <p>iCloud 同期は<strong>初期設定でオフ</strong>です。<em>設定 &rarr; iCloud 同期</em> から有効にした場合のみ、ご自身のプライベートな Apple CloudKit データベース（<code>iCloud.jp.titze.t68kwatchbench</code>）を通じて同期されます。開発者がそのデータへアクセスすることはありません。</p>
+      <h2>エクスポート &amp; 精度カード</h2>
+      <p>CSV ログ、JSON v2 バックアップ（任意のサムネイル・文字盤写真の同梱を含む）、および PNG 精度カードはすべて端末内で生成され、ご自身が共有シート等で選択した送信先のみに共有されます。</p>
+      <h2>データの保持と削除</h2>
+      <p>アプリ内で個別の時計や記録を削除したり、iCloud 同期をオフにしたり、アプリを削除することでローカルデータを消去できます。iCloud 上のデータは Apple デバイスの <em>iCloud ストレージ</em> 設定から管理・削除できます。</p>
+      <h2 id="children">お子様のプライバシー</h2>
+      <p>T68k のアプリは、13歳未満のお子様を含め、個人情報を収集しません。</p>
+      <h2 id="changes">ポリシーの変更</h2>
+      <p>今後のアップデートでデータの取り扱いが変わる場合は、リリース前に発効日を更新して本ページでお知らせします。</p>
+      <h2 id="contact">お問い合わせ</h2>
+      <p>本プライバシーポリシーに関するご質問は、<span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span> までご連絡ください。</p>
+      <p class="project-meta-links">
+        <a href="../../../../ja/projects/watchbench/support/">サポート</a><span class="lang-sep" aria-hidden="true">&middot;</span>        <a href="../../../../ja/privacy/">サイトのプライバシーポリシー</a>      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Thorsten Titze (Toshi68k)</span>
+      <div class="footer-links">
+        <a href="../../../../ja/">ホーム</a>
+        <a href="../../../../ja/support/">サポート</a>
+        <a href="../../../../ja/privacy/">プライバシー</a>
+        <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="status-bar" aria-hidden="true">
+    <div class="status-left">
+      <span class="mode-pill">NOR</span>
+      <span>t68k/ja/projects/watchbench/privacy/index.html</span>
+    </div>
+    <div class="status-right">
+      <span class="status-hide-sm">テレメトリ 0%</span>
+      <span>日本</span>
+    </div>
+  </div>
+
+  <script src="../../../../script.js?v=4aefd55a"></script>
+</body>
+</html>

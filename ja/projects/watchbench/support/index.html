@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>サポート — T68k WatchBench</title>
+  <meta name="description" content="サポート: T68k WatchBench">
+  <link rel="alternate" hreflang="en" href="https://t68k.titze.jp/projects/watchbench/support/">
+  <link rel="alternate" hreflang="de" href="https://t68k.titze.jp/de/projects/watchbench/support/">
+  <link rel="alternate" hreflang="ja" href="https://t68k.titze.jp/ja/projects/watchbench/support/">
+  <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/projects/watchbench/support/">
+  <link rel="icon" type="image/svg+xml" href="../../../../favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../../apple-touch-icon.png">
+  <link rel="stylesheet" href="../../../../styles.css?v=8abd97ff">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../../ja/">
+        <span class="brand-mark">T68k</span>
+        <span class="brand-path">~/ja/projects/watchbench/support</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../../../../ja/#tools">ツール</a>
+        <a href="../../../../ja/#about">プロフィール</a>
+        <a href="../../../../ja/support/" aria-current="page">サポート</a>
+        <a href="../../../../ja/privacy/">プライバシー</a>
+      </nav>
+      <div class="header-controls">
+        <span class="lang-switch" aria-label="Language"><a href="../../../../projects/watchbench/support/" hreflang="en">en</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../../../de/projects/watchbench/support/" hreflang="de">de</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../../../ja/projects/watchbench/support/" hreflang="ja" aria-current="true">ja</a></span>
+        <button class="theme-btn" id="theme-toggle" type="button" data-light="ライト" data-dark="ダーク" aria-label="Toggle color theme">ダーク</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-header">
+      <div class="container">
+        <a class="back-link" href="../../../../ja/projects/watchbench/">&larr; T68k WatchBench</a>
+        <span class="eyebrow">ヘルプセンター · FAQ & トラブルシューティング</span>
+        <h1>T68k WatchBench — サポート</h1>
+        <p class="doc-meta">アナログ腕時計コレクション管理 &amp; 精度計測ワークベンチ</p>
+      </div>
+    </section>
+
+    <div class="container doc-body">
+      <h2>お問い合わせ・バグ報告</h2>
+      <p>ご質問や App Store 関連のご相談はメールでご連絡ください。再現できるバグや機能要望は、各プロジェクトの Issue Tracker からお送りいただくとスムーズです。</p>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="label">メールサポート</div>
+          <div class="val"><span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span></div>
+        </div>
+        <div class="contact-card">
+          <div class="label">T68k WatchBench Issues</div>
+          <div class="val"><a href="https://github.com/Toshi68k/t68k-watchbench-support/issues" target="_blank" rel="noopener">GitHub Issues &rarr;</a></div>
+        </div>
+      </div>
+
+
+      <h2>T68k WatchBench — よくある質問・トラブルシューティング</h2>
+      <h3>カメラ &amp; 文字盤の光学アライメント</h3>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>文字盤の近くでピントが合いません。</summary>
+          <div class="faq-answer">
+            <p>iPhone Pro モデルでは、WatchBench のカメラ画面で<strong>マクロ</strong>レンズを選択し、照準が緑色に変わる位置まで少し近づけてください。</p>
+            <p>風防の反射を抑えるため、照明の真下を避け、均一な間接光の下で撮影するとフォーカスが安定します。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>自動補正で 12 時位置の向きがずれてしまいます。</summary>
+          <div class="faq-answer">
+            <p><strong>&minus;90&deg; / +90&deg;</strong> ボタンまたは <strong>12時を検出</strong> ボタンで向きを整え、スライダーや長押し対応の <code>&minus;</code> / <code>+</code> ボタンで微調整してください。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>クロノグラフやスモールセコンド腕時計の計測方法は？</summary>
+          <div class="faq-answer">
+            <p>時計プロファイルで秒針レイアウトを <strong>6 / 9 / 3時スモールセコンド</strong>（または<strong>カスタム</strong>）に設定してください。確認画面の拡大ルーペで軸位置を調整したり、針先を直接ドラッグして修正できます。</p>
+          </div>
+        </details>
+      </div>
+      <h3>音響ティック解析（タイムグラファー）</h3>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>時計のティック音をうまく拾えません。</summary>
+          <div class="faq-answer">
+            <p>静かな場所で、リューズまたは裏蓋を iPhone 下部のマイクに直接当ててください（厚いケースは外すと改善する場合があります）。わずかな環境音や机の振動でも S/N 比が下がります。</p>
+            <p>特殊なムーブメントの場合は、<em>自動</em> ではなく正確な<strong>振動数（vph）</strong>や<strong>キャリバープリセット</strong>を選択してください。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>振り角（Amplitude）が「—」（表示なし）になるのはなぜですか？</summary>
+          <div class="faq-answer">
+            <p>振り角の算出には、各ティック波形内の副ピークを鮮明に検出できることと、正しいリフトアングルの設定が必要です。ノイズが多い場合、不正確な値が表示されないよう、あえて非表示にしています。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>音声は録音・アップロードされますか？</summary>
+          <div class="faq-answer">
+            <p>いいえ。日差・片振り・ビートトレースの算出のためメモリ上でのみ処理し、保存や送信は一切行いません。詳細は<a href="../../../../ja/projects/watchbench/privacy/">プライバシーポリシー</a>をご覧ください。</p>
+          </div>
+        </details>
+      </div>
+      <h3>磁気チェック・iCloud・バックアップ</h3>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>時計を近づける前から磁気メーターが振れます。</summary>
+          <div class="faq-answer">
+            <p>ノート PC、スピーカー、MagSafe アクセサリ、スチール製デスク、電源アダプタから離れた場所で<strong>校正</strong>を実行してください。WatchBench は周囲の基準磁場からの相対変化（<code>&Delta;B</code>）を計測します。</p>
+            <p>※ クォーツ時計は内蔵ステップモーターの磁石により、正常でも小さな変化を示すことがあります。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>iCloud 同期をオンにしてもすぐ反映されません。</summary>
+          <div class="faq-answer">
+            <p>iCloud 同期は初期設定でオフになっており、<strong>次回のアプリ起動時</strong>から有効になります。両方の端末で WatchBench を完全に終了して再起動し、同じ Apple Account で iCloud Drive が有効になっているか確認してください。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>コレクションのバックアップや移行方法は？</summary>
+          <div class="faq-answer">
+            <p><em>設定 &rarr; エクスポート</em> から <strong>CSV</strong> を書き出せるほか、<em>設定 &rarr; コレクションのバックアップ</em> から全データを含む <strong>JSON v2 バックアップ</strong>（時計・精度規格・計測記録・整備履歴・任意の画像同梱）を作成できます。<em>コレクションバックアップを読み込む（JSON）…</em> からいつでも復元・マージでき、既存の画像は上書きされません。</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>表示言語を変更するには？</summary>
+          <div class="faq-answer">
+            <p>English / Deutsch / 日本語 に対応しており、アプリ内の<em>設定</em>からすぐに切り替えられます。カメラやマイクの権限アラートは iOS の <em>設定 &rarr; アプリ &rarr; WatchBench &rarr; 言語</em> に従います。</p>
+          </div>
+        </details>
+      </div>
+      <p class="project-meta-links">
+        <a href="../../../../ja/projects/watchbench/privacy/">プライバシーポリシー</a><span class="lang-sep" aria-hidden="true">&middot;</span>        <a href="../../../../ja/support/">サポート・FAQ 一覧</a>      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Thorsten Titze (Toshi68k)</span>
+      <div class="footer-links">
+        <a href="../../../../ja/">ホーム</a>
+        <a href="../../../../ja/support/">サポート</a>
+        <a href="../../../../ja/privacy/">プライバシー</a>
+        <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="status-bar" aria-hidden="true">
+    <div class="status-left">
+      <span class="mode-pill">NOR</span>
+      <span>t68k/ja/projects/watchbench/support/index.html</span>
+    </div>
+    <div class="status-right">
+      <span class="status-hide-sm">テレメトリ 0%</span>
+      <span>日本</span>
+    </div>
+  </div>
+
+  <script src="../../../../script.js?v=4aefd55a"></script>
+</body>
+</html>

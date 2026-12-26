@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — T68k WatchBench</title>
+  <meta name="description" content="Support: T68k WatchBench">
+  <link rel="alternate" hreflang="en" href="https://t68k.titze.jp/projects/watchbench/support/">
+  <link rel="alternate" hreflang="de" href="https://t68k.titze.jp/de/projects/watchbench/support/">
+  <link rel="alternate" hreflang="ja" href="https://t68k.titze.jp/ja/projects/watchbench/support/">
+  <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/projects/watchbench/support/">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../apple-touch-icon.png">
+  <link rel="stylesheet" href="../../../styles.css?v=8abd97ff">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../">
+        <span class="brand-mark">T68k</span>
+        <span class="brand-path">~/projects/watchbench/support</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../../../#tools">tools</a>
+        <a href="../../../#about">about</a>
+        <a href="../../../support/" aria-current="page">support</a>
+        <a href="../../../privacy/">privacy</a>
+      </nav>
+      <div class="header-controls">
+        <span class="lang-switch" aria-label="Language"><a href="../../../projects/watchbench/support/" hreflang="en" aria-current="true">en</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../../de/projects/watchbench/support/" hreflang="de">de</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../../ja/projects/watchbench/support/" hreflang="ja">ja</a></span>
+        <button class="theme-btn" id="theme-toggle" type="button" data-light="light" data-dark="dark" aria-label="Toggle color theme">dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-header">
+      <div class="container">
+        <a class="back-link" href="../../../projects/watchbench/">&larr; T68k WatchBench</a>
+        <span class="eyebrow">Help Center · FAQ & Troubleshooting</span>
+        <h1>T68k WatchBench — Support</h1>
+        <p class="doc-meta">Analog watch collection & accuracy workbench</p>
+      </div>
+    </section>
+
+    <div class="container doc-body">
+      <h2>Contact &amp; Bug Reports</h2>
+      <p>For questions, App Store support, or anything you'd rather not post publicly, send an email. For reproducible bugs or feature requests, the project issue trackers are the fastest path.</p>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="label">Email Support</div>
+          <div class="val"><span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span></div>
+        </div>
+        <div class="contact-card">
+          <div class="label">T68k WatchBench Issues</div>
+          <div class="val"><a href="https://github.com/Toshi68k/t68k-watchbench-support/issues" target="_blank" rel="noopener">GitHub Issues &rarr;</a></div>
+        </div>
+      </div>
+
+
+      <h2>T68k WatchBench — FAQ &amp; Troubleshooting</h2>
+      <h3>Camera &amp; Optical Dial Alignment</h3>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>The camera won't focus closely on my watch dial.</summary>
+          <div class="faq-answer">
+            <p>On iPhone Pro models, select the <strong>Macro</strong> lens inside WatchBench's camera screen and hold the watch slightly closer until the reticle turns green.</p>
+            <p>Good, even, indirect lighting helps avoid harsh crystal glare and lets autofocus lock faster. Avoid pointing directly into overhead bulbs.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Auto-alignment got the 12 o'clock orientation wrong.</summary>
+          <div class="faq-answer">
+            <p>Use the <strong>&minus;90&deg; / +90&deg;</strong> buttons or the opt-in <strong>Find 12</strong> button to rotate the dial upright, then fine-tune with the slider or press-and-hold <code>&minus;</code> / <code>+</code> nudge controls.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I measure a chronograph or small-seconds watch?</summary>
+          <div class="faq-answer">
+            <p>In the watch's profile, set the seconds-hand layout to <strong>6 / 9 / 3 o'clock Small Seconds</strong> (or <strong>Custom Sub-dial</strong>). During verification, use the magnified Small Seconds loupe to adjust the sub-dial pinion or drag the hand tip directly.</p>
+          </div>
+        </details>
+      </div>
+      <h3>Acoustic Tick Analysis (Timegrapher)</h3>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>WatchBench isn't picking up my watch's tick reliably.</summary>
+          <div class="faq-answer">
+            <p>Move to a quiet room and rest the watch crown or caseback directly against the iPhone's bottom microphone (removing thick cases can help). Watches beat very quietly—even faint background hum or desk vibration lowers the signal-to-noise ratio.</p>
+            <p>If your movement's beat rate is unusual, select the exact <strong>Beat Rate (VPH)</strong> or a matching <strong>Caliber Preset</strong> in the watch profile instead of leaving it on <em>Auto</em>.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Why does Amplitude sometimes show "—" (unavailable)?</summary>
+          <div class="faq-answer">
+            <p>Amplitude depends on detecting clear locking/drop sub-peaks inside each tick impulse and knowing the movement's lift angle. When the signal is too noisy or muffled, WatchBench intentionally hides amplitude instead of guessing an inaccurate number.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Does acoustic analysis record or upload audio?</summary>
+          <div class="faq-answer">
+            <p>No. Audio is processed strictly in memory on your device to calculate rate, beat error, and beat trace. Nothing is saved or transmitted. See the <a href="../../../projects/watchbench/privacy/">Privacy Policy</a> for full details.</p>
+          </div>
+        </details>
+      </div>
+      <h3>Magnetism Check, iCloud &amp; Backups</h3>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>The magnetism gauge jumps around before I bring the watch close.</summary>
+          <div class="faq-answer">
+            <p>Move away from laptops, speakers, MagSafe accessories, desks with steel frames, and power bricks, then tap <strong>Calibrate</strong>. WatchBench measures relative deflection (<code>&Delta;B</code>) from the ambient baseline, so a clean baseline gives the most reliable result.</p>
+            <p>Note: quartz watches contain a tiny stepper motor magnet, which can register small deflections normally.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>I turned on iCloud Sync—why didn't my watches appear immediately?</summary>
+          <div class="faq-answer">
+            <p>iCloud Sync is off by default and takes effect on the <strong>next app launch</strong>. Fully quit and reopen WatchBench on both devices, ensure you're signed into the same Apple Account with iCloud Drive enabled, and allow a moment for initial sync.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I back up or transfer my collection?</summary>
+          <div class="faq-answer">
+            <p>Export <strong>CSV</strong> logs under <em>Settings &rarr; Export</em>, or create a full <strong>JSON v2 backup</strong> (watches, specs, measurements, service history, and optional embedded images) under <em>Settings &rarr; Collection Backup</em>. Restore or merge backups anytime via <em>Import Collection Backup (JSON)&hellip;</em>—existing images are never overwritten.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I change the app language?</summary>
+          <div class="faq-answer">
+            <p>WatchBench supports English, Deutsch, and 日本語. Change it instantly inside <em>Settings</em>. System permission alerts (camera/microphone) follow the per-app language in iOS <em>Settings &rarr; Apps &rarr; WatchBench &rarr; Language</em>.</p>
+          </div>
+        </details>
+      </div>
+      <p class="project-meta-links">
+        <a href="../../../projects/watchbench/privacy/">Privacy policy</a><span class="lang-sep" aria-hidden="true">&middot;</span>        <a href="../../../support/">All support &amp; FAQ</a>      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Thorsten Titze (Toshi68k)</span>
+      <div class="footer-links">
+        <a href="../../../">home</a>
+        <a href="../../../support/">support</a>
+        <a href="../../../privacy/">privacy</a>
+        <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="status-bar" aria-hidden="true">
+    <div class="status-left">
+      <span class="mode-pill">NOR</span>
+      <span>t68k/projects/watchbench/support/index.html</span>
+    </div>
+    <div class="status-right">
+      <span class="status-hide-sm">0% telemetry</span>
+      <span>Japan</span>
+    </div>
+  </div>
+
+  <script src="../../../script.js?v=4aefd55a"></script>
+</body>
+</html>

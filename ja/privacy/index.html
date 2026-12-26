@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>プライバシーポリシー — T68k &amp; WatchBench</title>
-  <meta name="description" content="プライバシーポリシー: T68k IntelliJ Helix、T68k WatchBench、T68k Fish Helix">
+  <title>プライバシーポリシー — T68k</title>
+  <meta name="description" content="T68k のソフトウェアおよび titze.jp のプライバシーポリシー（各プロジェクトの個別ページへのリンク付き）。">
   <link rel="alternate" hreflang="en" href="https://t68k.titze.jp/privacy/">
   <link rel="alternate" hreflang="de" href="https://t68k.titze.jp/de/privacy/">
   <link rel="alternate" hreflang="ja" href="https://t68k.titze.jp/ja/privacy/">
   <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/privacy/">
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
-  <link rel="stylesheet" href="../../styles.css?v=a6633f75">
+  <link rel="stylesheet" href="../../styles.css?v=8abd97ff">
 </head>
 <body>
   <header class="site-header">
@@ -47,33 +47,27 @@
         <strong>概要:</strong> T68k のアプリおよび本サイトは、解析データの収集、広告表示、サードパーティ製トラッキング SDK の利用、および個人データの販売・共有を一切行いません。
       </div>
 
-      <h2 id="watchbench">T68k WatchBench</h2>
-      <p><strong>T68k WatchBench</strong>（ホーム画面名: <em>WatchBench</em>）は<strong>ローカルファースト</strong>設計です。開発者は、時計データ・写真・音声・計測結果を受信・保存するサーバーを運営していません。</p>
+      <h2>プロジェクト別プライバシーポリシー</h2>
+      <p>各 T68k プロジェクトのプライバシーポリシーは個別ページに掲載しています。</p>
+      <div class="contact-grid">
+        <div class="contact-card" id="intellij-helix">
+          <div class="label">T68k IntelliJ Helix</div>
+          <div class="val"><a href="../../ja/projects/intellij-helix/privacy/">プライバシーポリシー &rarr;</a></div>
+          <p class="dir-card-note">IntelliJ IDEA 向け Helix モーダル編集 &amp; 拡張ツール</p>
+        </div>
+        <div class="contact-card" id="watchbench">
+          <div class="label">T68k WatchBench</div>
+          <div class="val"><a href="../../ja/projects/watchbench/privacy/">プライバシーポリシー &rarr;</a></div>
+          <p class="dir-card-note">アナログ腕時計コレクション管理 &amp; 精度計測ワークベンチ</p>
+        </div>
+        <div class="contact-card" id="fish-helix">
+          <div class="label">T68k Fish Helix</div>
+          <div class="val"><a href="../../ja/projects/fish-helix/privacy/">プライバシーポリシー &rarr;</a></div>
+          <p class="dir-card-note">Fish シェル向け selection-first Helix モーダル編集プラグイン</p>
+        </div>
+      </div>
 
-      <table class="summary-table">
-        <thead>
-          <tr><th>機能 / データ</th><th>利用目的</th><th>端末外への送信</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><strong>時計プロファイル・計測記録・整備履歴</strong></td><td>精度と履歴を管理するため、Apple SwiftData で端末内に保存します。</td><td>任意の iCloud 同期をオンにした場合のみ（ご自身のプライベート iCloud）。</td></tr>
-          <tr><td><strong>カメラ・写真ライブラリ</strong></td><td>端末内での針検出およびサムネイル保存のための文字盤撮影・読み込み。</td><td>iCloud 同期がオンの場合、またはご自身で精度カード等を共有した場合のみ。</td></tr>
-          <tr><td><strong>マイク</strong></td><td>端末内でのリアルタイム音響ティック / トック解析（計測中のバックグラウンド音声処理を含む）。</td><td><strong>いいえ。</strong> 音声はメモリ上でのみ解析し、録音・保存・送信は一切行いません。</td></tr>
-          <tr><td><strong>モーション / 磁気センサー</strong></td><td>端末内での帯磁チェック（<code>&Delta;B</code> 測定）。</td><td><strong>いいえ。</strong> 測定値はメモリ上でのみ処理します。</td></tr>
-          <tr><td><strong>任意の SNTP 時刻確認</strong></td><td>基準時計画面で手動実行した場合のみ、時刻差確認のため <code>time.apple.com</code> (UDP 123) に問い合わせます。</td><td>Apple への標準的な時刻問い合わせのみ。個人情報や時計データは送信されません。</td></tr>
-          <tr><td><strong>通知</strong></td><td>端末内でスケジュールされるローカル計測リマインダー。</td><td><strong>いいえ。</strong> 開発者のプッシュ通知サーバーは使用しません。</td></tr>
-          <tr><td><strong>ライブアクティビティ / Dynamic Island</strong></td><td>音響計測中の経過時間・日差・片振り・6姿勢の進捗を端末内に表示します。</td><td><strong>いいえ。</strong> 開発者のプッシュ通知サーバーは使用しません。</td></tr>
-          <tr><td><strong>ホーム / ロック画面ウィジェット</strong></td><td>WatchBench 本体とウィジェット間でのみ共有するローカル App Group コンテナを使い、精度データを表示します。</td><td><strong>いいえ。</strong></td></tr>
-        </tbody>
-      </table>
 
-      <h3>任意の iCloud 同期</h3>
-      <p>iCloud 同期は<strong>初期設定でオフ</strong>です。<em>設定 &rarr; iCloud 同期</em> から有効にした場合のみ、ご自身のプライベートな Apple CloudKit データベース（<code>iCloud.jp.titze.t68kwatchbench</code>）を通じて同期されます。開発者がそのデータへアクセスすることはありません。</p>
-      <h3>エクスポート &amp; 精度カード</h3>
-      <p>CSV ログ、JSON v2 バックアップ（任意のサムネイル・文字盤写真の同梱を含む）、および PNG 精度カードはすべて端末内で生成され、ご自身が共有シート等で選択した送信先のみに共有されます。</p>
-      <h3>データの保持と削除</h3>
-      <p>アプリ内で個別の時計や記録を削除したり、iCloud 同期をオフにしたり、アプリを削除することでローカルデータを消去できます。iCloud 上のデータは Apple デバイスの <em>iCloud ストレージ</em> 設定から管理・削除できます。</p>
-      <h2 id="other-tools">その他の T68k ツール</h2>
-      <p>T68k のツール（<strong>T68k IntelliJ Helix、T68k Fish Helix</strong>）にはテレメトリ、解析、広告 SDK は一切含まれていません。</p>
       <h2 id="website">本ウェブサイトについて</h2>
       <p>この静的サイトは Cookie、解析スクリプト、外部 Web フォント、広告トラッカーを使用していません。ライト / ダーク切替ボタンを押した場合のみ、選択内容がブラウザのローカルストレージに保存されます。なお、本サイトは GitHub Pages でホスティングされており、配信およびセキュリティのため GitHub 側で IP アドレス等の標準的なアクセスログが処理される場合があります（詳細は <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub プライバシーステートメント</a> をご参照ください）。</p>
       <h2 id="children">お子様のプライバシー</h2>

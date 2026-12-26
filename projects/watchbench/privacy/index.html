@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — T68k WatchBench</title>
+  <meta name="description" content="Privacy Policy: T68k WatchBench">
+  <link rel="alternate" hreflang="en" href="https://t68k.titze.jp/projects/watchbench/privacy/">
+  <link rel="alternate" hreflang="de" href="https://t68k.titze.jp/de/projects/watchbench/privacy/">
+  <link rel="alternate" hreflang="ja" href="https://t68k.titze.jp/ja/projects/watchbench/privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/projects/watchbench/privacy/">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../apple-touch-icon.png">
+  <link rel="stylesheet" href="../../../styles.css?v=8abd97ff">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../">
+        <span class="brand-mark">T68k</span>
+        <span class="brand-path">~/projects/watchbench/privacy</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../../../#tools">tools</a>
+        <a href="../../../#about">about</a>
+        <a href="../../../support/">support</a>
+        <a href="../../../privacy/" aria-current="page">privacy</a>
+      </nav>
+      <div class="header-controls">
+        <span class="lang-switch" aria-label="Language"><a href="../../../projects/watchbench/privacy/" hreflang="en" aria-current="true">en</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../../de/projects/watchbench/privacy/" hreflang="de">de</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../../ja/projects/watchbench/privacy/" hreflang="ja">ja</a></span>
+        <button class="theme-btn" id="theme-toggle" type="button" data-light="light" data-dark="dark" aria-label="Toggle color theme">dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-header">
+      <div class="container">
+        <a class="back-link" href="../../../projects/watchbench/">&larr; T68k WatchBench</a>
+        <span class="eyebrow">Legal · App Store Privacy Policy</span>
+        <h1>T68k WatchBench — Privacy Policy</h1>
+        <p class="doc-meta">Effective date: December 26, 2026 &middot; Contact: <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span></p>
+      </div>
+    </section>
+
+    <div class="container doc-body">
+      <div class="callout">
+        <strong>Summary:</strong> <strong>T68k WatchBench</strong> does not include telemetry, analytics, or advertising SDKs, and does not collect or transmit personal data.
+      </div>
+
+
+      <p><strong>T68k WatchBench</strong> (Home Screen name: <em>WatchBench</em>) is designed as a <strong>local-first</strong> application. The developer does not operate a backend server that receives, stores, or analyzes your watch collection, photos, audio, or measurements.</p>
+
+      <table class="summary-table">
+        <thead>
+          <tr><th>Capability / Data</th><th>Purpose</th><th>Leaves Your Device?</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Watch profiles, readings &amp; service logs</strong></td><td>Stored locally via Apple SwiftData to track accuracy and history.</td><td>Only if you turn on optional iCloud Sync (your private iCloud account).</td></tr>
+          <tr><td><strong>Camera &amp; Photo Library</strong></td><td>Capturing or importing watch dial photos for on-device hand detection and saving thumbnails.</td><td>Only if you turn on optional iCloud Sync or manually export/share a card.</td></tr>
+          <tr><td><strong>Microphone</strong></td><td>Real-time on-device acoustic tick/tock DSP analysis (supports background audio during active sessions).</td><td><strong>No.</strong> Audio is analyzed in memory and never recorded, saved, or transmitted.</td></tr>
+          <tr><td><strong>Motion / Magnetometer</strong></td><td>On-device magnetic field screening (<code>&Delta;B</code>) to check for watch magnetization.</td><td><strong>No.</strong> Readings stay in memory on your device.</td></tr>
+          <tr><td><strong>Optional SNTP Time Check</strong></td><td>When manually triggered in the Reference Clock, queries <code>time.apple.com</code> (UDP port 123) to measure clock offset.</td><td>Only the standard network time request to Apple. No personal or watch data is sent.</td></tr>
+          <tr><td><strong>Notifications</strong></td><td>Local measurement reminders scheduled on your device.</td><td><strong>No.</strong> No developer push notification servers are used.</td></tr>
+          <tr><td><strong>Live Activities &amp; Dynamic Island</strong></td><td>Displays elapsed time, live rate, beat error, and 6-position progress locally during active acoustic sessions.</td><td><strong>No.</strong> No developer push notification servers are used.</td></tr>
+          <tr><td><strong>Home / Lock Screen Widgets</strong></td><td>Displays watch accuracy snapshots via a local App Group container shared only between WatchBench and its widget extension.</td><td><strong>No.</strong></td></tr>
+        </tbody>
+      </table>
+
+      <h2>Optional iCloud Sync</h2>
+      <p>iCloud Sync is <strong>turned off by default</strong>. If you choose to enable it in <em>Settings &rarr; iCloud Sync</em>, WatchBench syncs your watch profiles, measurements, service records, and saved dial snapshots exclusively through your personal private Apple CloudKit database (<code>iCloud.jp.titze.t68kwatchbench</code>). The developer has no access to your iCloud data. Apple's handling of iCloud data is governed by Apple's Privacy Policy.</p>
+      <h2>Exports &amp; Shareable Accuracy Cards</h2>
+      <p>When you export CSV logs, JSON v2 backups (which can optionally include embedded watch thumbnails and dial snapshots), or accuracy card PNG images, those files are generated locally on your device and shared only with the destination you choose via the system share sheet or file picker.</p>
+      <h2>Data Retention &amp; Deletion</h2>
+      <p>You are in full control of your data. You can delete individual watches or records inside the app, disable iCloud Sync in Settings, or uninstall WatchBench to delete all local app data. To remove synced data from iCloud, manage or delete WatchBench's storage in your Apple device's <em>iCloud Storage</em> settings.</p>
+      <h2 id="children">Children's Privacy</h2>
+      <p>T68k apps do not knowingly collect personal information from anyone, including children under 13.</p>
+      <h2 id="changes">Changes to This Policy</h2>
+      <p>If a future update changes how any app handles data, this page will be updated with a new effective date prior to release.</p>
+      <h2 id="contact">Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please email <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span>.</p>
+      <p class="project-meta-links">
+        <a href="../../../projects/watchbench/support/">Support</a><span class="lang-sep" aria-hidden="true">&middot;</span>        <a href="../../../privacy/">Website Privacy Policy</a>      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Thorsten Titze (Toshi68k)</span>
+      <div class="footer-links">
+        <a href="../../../">home</a>
+        <a href="../../../support/">support</a>
+        <a href="../../../privacy/">privacy</a>
+        <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="status-bar" aria-hidden="true">
+    <div class="status-left">
+      <span class="mode-pill">NOR</span>
+      <span>t68k/projects/watchbench/privacy/index.html</span>
+    </div>
+    <div class="status-right">
+      <span class="status-hide-sm">0% telemetry</span>
+      <span>Japan</span>
+    </div>
+  </div>
+
+  <script src="../../../script.js?v=4aefd55a"></script>
+</body>
+</html>

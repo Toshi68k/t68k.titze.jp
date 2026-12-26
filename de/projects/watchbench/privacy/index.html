@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datenschutzerklärung — T68k WatchBench</title>
+  <meta name="description" content="Datenschutzerklärung: T68k WatchBench">
+  <link rel="alternate" hreflang="en" href="https://t68k.titze.jp/projects/watchbench/privacy/">
+  <link rel="alternate" hreflang="de" href="https://t68k.titze.jp/de/projects/watchbench/privacy/">
+  <link rel="alternate" hreflang="ja" href="https://t68k.titze.jp/ja/projects/watchbench/privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/projects/watchbench/privacy/">
+  <link rel="icon" type="image/svg+xml" href="../../../../favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../../apple-touch-icon.png">
+  <link rel="stylesheet" href="../../../../styles.css?v=8abd97ff">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../../de/">
+        <span class="brand-mark">T68k</span>
+        <span class="brand-path">~/de/projects/watchbench/privacy</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../../../../de/#tools">tools</a>
+        <a href="../../../../de/#about">über</a>
+        <a href="../../../../de/support/">support</a>
+        <a href="../../../../de/privacy/" aria-current="page">datenschutz</a>
+      </nav>
+      <div class="header-controls">
+        <span class="lang-switch" aria-label="Language"><a href="../../../../projects/watchbench/privacy/" hreflang="en">en</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../../../de/projects/watchbench/privacy/" hreflang="de" aria-current="true">de</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../../../ja/projects/watchbench/privacy/" hreflang="ja">ja</a></span>
+        <button class="theme-btn" id="theme-toggle" type="button" data-light="hell" data-dark="dunkel" aria-label="Toggle color theme">dunkel</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-header">
+      <div class="container">
+        <a class="back-link" href="../../../../de/projects/watchbench/">&larr; T68k WatchBench</a>
+        <span class="eyebrow">Rechtliches · App-Store-Datenschutzerklärung</span>
+        <h1>T68k WatchBench — Datenschutzerklärung</h1>
+        <p class="doc-meta">Stand: 26. Dezember 2026 &middot; Kontakt: <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span></p>
+      </div>
+    </section>
+
+    <div class="container doc-body">
+      <div class="callout">
+        <strong>Kurzfassung:</strong> <strong>T68k WatchBench</strong> enthält keine Telemetrie-, Analyse- oder Werbe-SDKs und erhebt oder überträgt keine personenbezogenen Daten.
+      </div>
+
+
+      <p><strong>T68k WatchBench</strong> (Home-Screen-Name: <em>WatchBench</em>) ist als <strong>Local-first</strong>-App konzipiert. Der Entwickler betreibt keinen Backend-Server, der deine Uhrensammlung, Fotos, Audioaufnahmen oder Messwerte empfängt, speichert oder auswertet.</p>
+
+      <table class="summary-table">
+        <thead>
+          <tr><th>Funktion / Daten</th><th>Zweck</th><th>Verlässt dein Gerät?</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Uhrenprofile, Messwerte &amp; Service-Logs</strong></td><td>Lokale Speicherung mit Apple SwiftData zur Verfolgung von Ganggenauigkeit und Historie.</td><td>Nur, wenn du die optionale iCloud-Synchronisierung aktivierst (dein privates iCloud-Konto).</td></tr>
+          <tr><td><strong>Kamera &amp; Fotomediathek</strong></td><td>Aufnahme oder Import von Zifferblattfotos zur lokalen Zeigererkennung und als Vorschaubild.</td><td>Nur bei aktiver iCloud-Synchronisierung oder wenn du eine Karte manuell exportierst/teilst.</td></tr>
+          <tr><td><strong>Mikrofon</strong></td><td>Echtzeit-DSP-Analyse für die akustische Tick/Tock-Messung auf dem Gerät (inkl. Hintergrundaudio während aktiver Sessions).</td><td><strong>Nein.</strong> Audio wird nur im Arbeitsspeicher analysiert und weder aufgezeichnet noch gespeichert oder übertragen.</td></tr>
+          <tr><td><strong>Bewegung / Magnetometer</strong></td><td>Lokale Magnetfeldprüfung (<code>&Delta;B</code>) zur Erkennung möglicher Magnetisierung.</td><td><strong>Nein.</strong> Messwerte verbleiben im Arbeitsspeicher deines Geräts.</td></tr>
+          <tr><td><strong>Optionaler SNTP-Zeitabgleich</strong></td><td>Fragt nur nach manuellem Start in der Referenzuhr <code>time.apple.com</code> (UDP-Port 123) ab, um den Uhrzeitversatz zu messen.</td><td>Nur die reguläre Zeitanfrage an Apple. Es werden keine persönlichen oder Uhrendaten gesendet.</td></tr>
+          <tr><td><strong>Mitteilungen</strong></td><td>Lokale Erinnerungen für Messungen direkt auf deinem Gerät.</td><td><strong>Nein.</strong> Es werden keine Push-Server des Entwicklers verwendet.</td></tr>
+          <tr><td><strong>Live-Aktivitäten &amp; Dynamic Island</strong></td><td>Zeigt verstrichene Zeit, Live-Gang, Abfallfehler und 6-Lagen-Fortschritt während aktiver Sessions lokal an.</td><td><strong>Nein.</strong> Es werden keine Push-Server des Entwicklers verwendet.</td></tr>
+          <tr><td><strong>Home- / Sperrbildschirm-Widgets</strong></td><td>Zeigt aktuelle Gangwerte über einen lokalen App-Group-Container, der ausschließlich zwischen WatchBench und der Widget-Erweiterung geteilt wird.</td><td><strong>Nein.</strong></td></tr>
+        </tbody>
+      </table>
+
+      <h2>Optionale iCloud-Synchronisierung</h2>
+      <p>Die iCloud-Synchronisierung ist <strong>standardmäßig deaktiviert</strong>. Wenn du sie unter <em>Einstellungen &rarr; iCloud-Sync</em> aktivierst, synchronisiert WatchBench deine Uhrenprofile, Messungen, Service-Einträge und gespeicherten Zifferblattfotos ausschließlich über deine private Apple-CloudKit-Datenbank (<code>iCloud.jp.titze.t68kwatchbench</code>). Der Entwickler hat keinen Zugriff auf deine iCloud-Daten. Es gilt die Datenschutzrichtlinie von Apple.</p>
+      <h2>Exporte &amp; teilbare Genauigkeitskarten</h2>
+      <p>CSV-Protokolle, JSON-v2-Backups (optional inklusive eingebetteter Uhren-Vorschaubilder und Zifferblattfotos) und PNG-Genauigkeitskarten werden lokal auf deinem Gerät erzeugt und nur an das Ziel weitergegeben, das du im Teilen-Menü auswählst.</p>
+      <h2>Speicherung &amp; Löschung</h2>
+      <p>Du behältst jederzeit die volle Kontrolle. Du kannst einzelne Uhren oder Einträge in der App löschen, iCloud-Sync deaktivieren oder WatchBench deinstallieren, um alle lokalen Daten zu entfernen. Synchronisierte iCloud-Daten lassen sich in den <em>iCloud-Speicher</em>-Einstellungen deines Apple-Geräts verwalten oder löschen.</p>
+      <h2 id="children">Datenschutz für Kinder</h2>
+      <p>T68k-Apps erfassen wissentlich keine personenbezogenen Daten von Kindern oder Jugendlichen.</p>
+      <h2 id="changes">Änderungen dieser Datenschutzerklärung</h2>
+      <p>Sollte sich die Datenverarbeitung in einem zukünftigen Update ändern, wird diese Seite vor der Veröffentlichung mit neuem Datum aktualisiert.</p>
+      <h2 id="contact">Kontakt</h2>
+      <p>Bei Fragen zu dieser Datenschutzerklärung schreibe bitte an <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span>.</p>
+      <p class="project-meta-links">
+        <a href="../../../../de/projects/watchbench/support/">Support</a><span class="lang-sep" aria-hidden="true">&middot;</span>        <a href="../../../../de/privacy/">Datenschutz der Website</a>      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Thorsten Titze (Toshi68k)</span>
+      <div class="footer-links">
+        <a href="../../../../de/">start</a>
+        <a href="../../../../de/support/">support</a>
+        <a href="../../../../de/privacy/">datenschutz</a>
+        <span class="js-email" data-u="t68k" data-d="titze.jp"><noscript>t68k [at] titze.jp</noscript></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="status-bar" aria-hidden="true">
+    <div class="status-left">
+      <span class="mode-pill">NOR</span>
+      <span>t68k/de/projects/watchbench/privacy/index.html</span>
+    </div>
+    <div class="status-right">
+      <span class="status-hide-sm">0% Telemetrie</span>
+      <span>Japan</span>
+    </div>
+  </div>
+
+  <script src="../../../../script.js?v=4aefd55a"></script>
+</body>
+</html>
