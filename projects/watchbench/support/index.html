@@ -11,20 +11,29 @@
   <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/projects/watchbench/support/">
   <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="../../../apple-touch-icon.png">
-  <link rel="stylesheet" href="../../../styles.css?v=8abd97ff">
+  <link rel="stylesheet" href="../../../styles.css?v=4d128998">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../../../">
-        <span class="brand-mark">T68k</span>
-        <span class="brand-path">~/projects/watchbench/support</span>
-      </a>
+      <div class="brand-group">
+        <a class="brand" href="../../../" aria-label="T68k home">
+          <span class="brand-mark">T68k</span>
+        </a>
+        <nav class="brand-crumbs" aria-label="Breadcrumb">
+          <a class="crumb-link" href="../../../">~</a><span class="crumb-sep" aria-hidden="true">/</span>
+          <a class="crumb-link" href="../../../#tools">projects</a><span class="crumb-sep" aria-hidden="true">/</span>
+          <a class="crumb-link" href="../../../projects/watchbench/">watchbench</a><span class="crumb-sep" aria-hidden="true">/</span>
+          <span class="crumb-current" aria-current="page">support</span>
+        </nav>
+      </div>
       <nav class="site-nav" aria-label="Primary">
         <a href="../../../#tools">tools</a>
         <a href="../../../#about">about</a>
-        <a href="../../../support/" aria-current="page">support</a>
-        <a href="../../../privacy/">privacy</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <span class="nav-scope" aria-hidden="true">site:</span>
+        <a href="../../../support/" title="General T68k support hub">support</a>
+        <a href="../../../privacy/" title="General T68k &amp; website privacy policy">privacy</a>
       </nav>
       <div class="header-controls">
         <span class="lang-switch" aria-label="Language"><a href="../../../projects/watchbench/support/" hreflang="en" aria-current="true">en</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../../de/projects/watchbench/support/" hreflang="de">de</a><span class="lang-sep" aria-hidden="true">/</span><a href="../../../ja/projects/watchbench/support/" hreflang="ja">ja</a></span>
@@ -32,18 +41,40 @@
       </div>
     </div>
   </header>
+  <div class="project-subnav">
+    <div class="container">
+      <nav class="project-tabs" aria-label="Project sections">
+        <a class="project-tab" href="../../../projects/watchbench/">overview</a>
+        <a class="project-tab is-active" href="../../../projects/watchbench/support/" aria-current="page">support</a>
+        <a class="project-tab" href="../../../projects/watchbench/privacy/">privacy</a>
+      </nav>
+    </div>
+  </div>
 
   <main>
     <section class="doc-header">
       <div class="container">
-        <a class="back-link" href="../../../projects/watchbench/">&larr; T68k WatchBench</a>
-        <span class="eyebrow">Help Center · FAQ & Troubleshooting</span>
-        <h1>T68k WatchBench — Support</h1>
-        <p class="doc-meta">Analog watch collection & accuracy workbench</p>
+        <div class="project-hero">
+          <div class="tool-icon tool-icon-lg" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v2M12 18.5v2M3.5 12h2M18.5 12h2"/><path d="M12 12V7.5M12 12l3.5 2"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>
+          </div>
+          <div class="project-hero-text">
+            <h1>T68k WatchBench — Support</h1>
+            <p class="tool-tagline">Analog watch collection & accuracy workbench</p>
+            <div class="tool-badges">
+              <span class="pill pill-accent">iOS</span>
+              <span class="pill pill-green">Free</span>
+              <span class="pill pill-amber">App Store</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <div class="container doc-body">
+      <div class="doc-submeta">
+        <span class="eyebrow">Help Center · FAQ & Troubleshooting</span>
+      </div>
       <h2>Contact &amp; Bug Reports</h2>
       <p>For questions, App Store support, or anything you'd rather not post publicly, send an email. For reproducible bugs or feature requests, the project issue trackers are the fastest path.</p>
 
@@ -133,7 +164,7 @@
         </details>
       </div>
       <p class="project-meta-links">
-        <a href="../../../projects/watchbench/privacy/">Privacy policy</a><span class="lang-sep" aria-hidden="true">&middot;</span>        <a href="../../../support/">All support &amp; FAQ</a>      </p>
+        <a href="../../../support/">All support &amp; FAQ</a>      </p>
     </div>
   </main>
 

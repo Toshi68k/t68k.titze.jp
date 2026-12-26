@@ -11,20 +11,26 @@
   <link rel="alternate" hreflang="x-default" href="https://t68k.titze.jp/">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
-  <link rel="stylesheet" href="../styles.css?v=8abd97ff">
+  <link rel="stylesheet" href="../styles.css?v=4d128998">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../ja/">
-        <span class="brand-mark">T68k</span>
-        <span class="brand-path">~/ja/</span>
-      </a>
+      <div class="brand-group">
+        <a class="brand" href="../ja/" aria-label="T68k home">
+          <span class="brand-mark">T68k</span>
+        </a>
+        <nav class="brand-crumbs" aria-label="Breadcrumb">
+          <a class="crumb-link crumb-current" href="../ja/" aria-current="page">~</a><span class="crumb-sep" aria-hidden="true">/</span>
+        </nav>
+      </div>
       <nav class="site-nav" aria-label="Primary">
         <a href="#tools">ツール</a>
         <a href="#about">プロフィール</a>
-        <a href="../ja/support/">サポート</a>
-        <a href="../ja/privacy/">プライバシー</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <span class="nav-scope" aria-hidden="true">全体:</span>
+        <a href="../ja/support/" title="T68k 全体のサポート・FAQ">サポート</a>
+        <a href="../ja/privacy/" title="T68k および本サイトのプライバシーポリシー">プライバシー</a>
       </nav>
       <div class="header-controls">
         <span class="lang-switch" aria-label="Language"><a href="../" hreflang="en">en</a><span class="lang-sep" aria-hidden="true">/</span><a href="../de/" hreflang="de">de</a><span class="lang-sep" aria-hidden="true">/</span><a href="../ja/" hreflang="ja" aria-current="true">ja</a></span>
