@@ -129,8 +129,11 @@ kbd {
 .header-inner {
   display: flex;
   align-items: center;
-  gap: 1.15rem;
+  justify-content: flex-end;
+  gap: 0.55rem 1.15rem;
   min-height: 3.75rem;
+  padding-top: 0.65rem;
+  padding-bottom: 0.65rem;
   flex-wrap: wrap;
 }
 
@@ -862,6 +865,12 @@ kbd {
 .callout strong {
   font-family: var(--font-mono);
   font-size: 0.85rem;
+}
+
+.doc-translation-note {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  margin: -0.5rem 0 1.5rem;
 }
 
 .summary-table {
